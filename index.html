@@ -125,6 +125,14 @@
   } .photo-card{margin:16px 0 0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .photo-card img{display:block;width:100%;height:auto}
 .photo-card figcaption{padding:12px 14px;color:var(--dim);font-size:14px;text-align:center}
+.news-box{background:var(--card);border:1px solid var(--line);border-right:4px solid var(--gold);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.news-box .date{font-size:12px;color:var(--gold)}
+.news-box h3{margin:4px 0;font-size:15px;color:var(--green)}
+.news-box p{margin:0;font-size:14px;color:var(--dim)}
+.audio-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.audio-box h3{margin:0 0 4px;font-size:15px;color:var(--green)}
+.audio-box p{margin:0 0 8px;font-size:13px;color:var(--dim)}
+.audio-box audio{width:100%;height:40px}
 </style>
 </head>
 <body>
@@ -133,6 +141,8 @@
   <div class="brand">آیت‌الله علی رستمی</div>
   <div class="menu">
     <a href="#about">معرفی</a>
+    <a href="#news">اخبار</a>
+<a href="#audio">صوت</a>
     <a href="#approach">رویکرد علمی</a>
     <a href="#topics">محورهای مورد تأکید</a>
     <a href="#activities">فعالیت‌ها</a>
@@ -203,6 +213,34 @@
       <li>انتشار فایل‌های صوتی و خلاصه جلسات در کانال ایتا</li>
     </ul>
   </section>
+  <section id="news">
+  <h2>اخبار و اطلاعیه‌ها</h2>
+  <div class="news-box">
+    <div class="date">۱۴۰۴/۰۹/۲۶</div>
+    <h3>برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی</h3>
+    <p>نشست هفتگی با موضوع معرفت‌شناسی و پاسخ به شبهات روز برگزار شد.</p>
+  </div>
+  <div class="news-box">
+    <div class="date">۱۴۰۴/۰۹/۲۰</div>
+    <h3>انتشار فایل صوتی جلسه جدید</h3>
+    <p>فایل صوتی جلسه سوم از سلسله مباحث فقر وجودی در کانال ایتا منتشر شد.</p>
+  </div>
+</section>
+
+<section id="audio">
+  <h2>صوت دروس و جلسات</h2>
+  <p class="muted">برای پخش، روی دکمه Play بزنید:</p>
+  <div class="audio-box">
+    <h3>جلسه اول — معرفت‌شناسی</h3>
+    <p>درس خارج · مدرسه پریزاد رضوی</p>
+    <audio controls preload="none" src="audio-01.mp3"></audio>
+  </div>
+  <div class="audio-box">
+    <h3>جلسه دوم — فقر وجودی و حکمت متعالیه</h3>
+    <p>درس خارج · مدرسه پریزاد رضوی</p>
+    <audio controls preload="none" src="audio-02.mp3"></audio>
+  </div>
+</section>
 <section id="gallery">
   <h2>تصویر</h2>
   <figure class="photo-card">
