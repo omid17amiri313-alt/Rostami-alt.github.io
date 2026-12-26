@@ -180,6 +180,47 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
   main{padding-left:14px;padding-right:14px}
   .toast{bottom:80px}
 }
+  /* ===== افکت‌های نورانی ===== */
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(184,138,68,.14), transparent 70%),
+    radial-gradient(760px 380px at 10% 18%, rgba(15,61,46,.10), transparent 70%);
+}
+body.dark::before{
+  background:
+    radial-gradient(900px 420px at 85% -10%, rgba(220,181,106,.14), transparent 70%),
+    radial-gradient(760px 380px at 10% 18%, rgba(111,194,161,.10), transparent 70%);
+}
+header{position:relative}
+header::after{
+  content:""; position:absolute; left:50%; top:50px; transform:translateX(-50%);
+  width:200px; height:200px; border-radius:50%; pointer-events:none; z-index:0;
+  background:radial-gradient(circle, rgba(184,138,68,.28), transparent 68%);
+  filter:blur(10px);
+}
+.photo,.avatar{
+  position:relative; z-index:2;
+  box-shadow:0 0 0 6px rgba(184,138,68,.12),0 14px 36px -10px rgba(10,30,22,.45),0 0 32px rgba(184,138,68,.28);
+}
+.btn-main::after{
+  content:""; position:absolute; top:0; bottom:0; width:45%;
+  background:linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent);
+  transform:translateX(-160%) skewX(-18deg);
+  transition:transform .7s ease;
+}
+.btn-main:hover::after{transform:translateX(280%) skewX(-18deg)}
+.slider{
+  border:1px solid rgba(184,138,68,.35);
+  box-shadow:0 1px 2px rgba(10,30,22,.06),0 24px 54px -24px rgba(10,30,22,.55),0 0 0 6px rgba(184,138,68,.07);
+}
+details.acc[open]{
+  border-color:rgba(184,138,68,.5);
+  box-shadow:0 16px 36px -18px rgba(184,138,68,.4);
+}
+.voice-item.on{
+  box-shadow:inset 3px 0 0 var(--gold), 0 8px 22px -12px rgba(184,138,68,.45);
+}
 </style>
 </head>
 <body>
@@ -353,6 +394,13 @@ const PHOTOS = [
   { src: SVG_ART("درس خارج فلسفه", "حکمت متعالیه و وجودشناسی", "#1d3557", "#0d1b2a"), cap: "درس خارج فلسفه متعالیه" },
   { src: SVG_ART("پاسخ به شبهات", "معرفت‌شناسی و شبهات روز", "#4a2c2a", "#241514"), cap: "جلسات پاسخ به شبهات روز" },
   { src: SVG_ART("خارج اصول فقه", "مباحث الفاظ و دلالت‌ها", "#2f4a3a", "#14231b"), cap: "درس خارج اصول فقه" }
+  { src: "88dd9cf0-f334-11f1-9d3a-bf5573a701ec.png", cap: "دیدار و گفت‌وگوی علمی" },
+{ src: "file_00000000769881f5b7debbfdc705cb16.png", cap: "کتاب «از فقر وجود تا معرفت حق»" },
+{ src: "c49a4c60-ee8a-11f1-b227-eb494b6e93de.png", cap: "نشست علمی «حلقه معرفت»" },
+{ src: "file_00000000e13c822f8cb37b4db774f7ed.png", cap: "جلسه درس خارج" },
+{ src: "file_00000000cb948210ad4a1ad6aeaac349.png", cap: "حضور در مدرسهٔ پریزاد رضوی" },
+{ src: "file_0000000091449210a55f3d6e8fdc9112.png", cap: "جلسه پرسش و پاسخ" },
+{ src: "file_0000000083888210862579846728e492.png", cap: "نشست علمی" },
 ];
 
   /* ===== داده‌های صوت‌ها =====
