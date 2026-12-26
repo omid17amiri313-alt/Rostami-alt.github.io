@@ -4,408 +4,308 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>آیت‌الله علی رستمی | مدرس خراسانی — پایگاه اطلاع‌رسانی</title>
-<meta name="description" content="پایگاه اطلاع‌رسانی آیت‌الله علی رستمی، مشهور به مدرس خراسانی؛ مدرس درس خارج فلسفه، فقه و اصول در حوزه علمیه خراسان، صوت جلسات، اخبار و تصاویر.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314503f'/%3E%3Cpath d='M32 11c8 8 12 15 12 23a12 12 0 0 1-24 0c0-8 4-15 12-23z' fill='%23caa04c'/%3E%3C/svg%3E">
+<title>آیت‌الله علی رستمی — مدرس خراسانی</title>
+<meta name="description" content="پایگاه اطلاع‌رسانی آیت‌الله علی رستمی (مدرس خراسانی): دروس، صوت، خلاصه جلسات، تصاویر و کانال رسمی ایتا.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d2e'/%3E%3Cpath d='M32 11c8 8 12 15 12 23a12 12 0 0 1-24 0c0-8 4-15 12-23z' fill='%23b88a44'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>
 :root{
-  --bg:#f6f5ef; --bg2:#efece2; --card:#ffffff;
-  --ink:#182420; --dim:#5c6f66;
-  --line:rgba(20,60,47,.13);
-  --green:#14503f; --green2:#1e6b56;
-  --gold:#b58a34; --gold2:#caa04c;
-  --ring:rgba(181,138,52,.35);
-  --shadow-sm:0 1px 2px rgba(16,24,20,.05),0 6px 16px -8px rgba(16,24,20,.14);
-  --shadow:0 1px 2px rgba(16,24,20,.05),0 18px 40px -16px rgba(16,24,20,.22);
-  --radius:16px;
-  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 2 42 22 22 42 2 22Z' fill='none' stroke='%2314503f' stroke-opacity='.06'/%3E%3C/svg%3E");
+  --bg:#f8f6f0;--card:#ffffff;--card2:#f1eee5;--ink:#17231e;--dim:#5a6c63;
+  --line:rgba(15,61,46,.12);--green:#14503f;--green2:#1d6b54;--gold:#b88936;--gold2:#caa04c;
+  --ring:rgba(184,137,54,.32);--shadow:0 1px 2px rgba(12,24,18,.05),0 14px 34px -16px rgba(12,24,18,.22);
+  --ease:cubic-bezier(.2,.75,.2,1);--r:14px;
 }
 body.dark{
-  --bg:#0a1210; --bg2:#0e1916; --card:#111d19;
-  --ink:#e9f2ed; --dim:#9bb2a7;
-  --line:rgba(255,255,255,.09);
-  --green:#7cc6a8; --green2:#93d6bb;
-  --gold:#e0b95a; --gold2:#eccb77;
-  --ring:rgba(224,185,90,.32);
-  --shadow-sm:0 1px 2px rgba(0,0,0,.4),0 8px 20px -10px rgba(0,0,0,.5);
-  --shadow:0 1px 2px rgba(0,0,0,.45),0 22px 48px -18px rgba(0,0,0,.65);
-  --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 2 42 22 22 42 2 22Z' fill='none' stroke='%23e9f2ed' stroke-opacity='.05'/%3E%3C/svg%3E");
+  --bg:#0b120f;--card:#111c17;--card2:#17251f;--ink:#eef4f0;--dim:#9bb2a6;
+  --line:rgba(255,255,255,.09);--green:#7cc6a8;--green2:#93d6bb;--gold:#e0b95a;--gold2:#eccb77;
+  --shadow:0 1px 2px rgba(0,0,0,.45),0 20px 46px -18px rgba(0,0,0,.65);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.95 Vazirmatn,Tahoma,sans-serif;transition:background .25s,color .25s;overflow-x:hidden}
-img{max-width:100%}
-a{color:var(--gold);text-decoration:underline;text-decoration-color:rgba(181,138,52,.4);text-underline-offset:3px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.85 Vazirmatn,Tahoma,sans-serif;overflow-x:clip;transition:background .25s var(--ease),color .25s var(--ease)}
+img{display:block;max-width:100%}
+a{color:var(--gold);text-decoration:none}
 a:hover{color:var(--gold2)}
+button,input{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ::selection{background:var(--gold);color:#1a1407}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:8px}
 
-nav{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding:10px clamp(12px,3vw,24px);background:rgba(255,255,255,.86);
-  -webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);
-  border-bottom:1px solid var(--line)}
-body.dark nav{background:rgba(10,18,16,.82)}
-.brand{font-weight:800;color:var(--green);font-size:15px;white-space:nowrap}
-.menu{display:flex;align-items:center;gap:4px;font-size:13.5px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(900px 420px at 85% -10%,rgba(184,137,54,.14),transparent 70%),
+             radial-gradient(760px 380px at 10% 18%,rgba(20,80,63,.10),transparent 70%),
+             radial-gradient(900px 460px at 50% 110%,rgba(20,80,63,.07),transparent 70%)}
+body.dark::before{background:radial-gradient(900px 420px at 85% -10%,rgba(224,185,90,.13),transparent 70%),
+             radial-gradient(760px 380px at 10% 18%,rgba(124,198,168,.10),transparent 70%),
+             radial-gradient(900px 460px at 50% 110%,rgba(124,198,168,.06),transparent 70%)}
+
+nav{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line);opacity:.96;backdrop-filter:blur(12px)}
+.nav-in{max-width:1060px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{font-weight:800;font-size:14px;color:var(--green);white-space:nowrap}
+.menu{display:flex;gap:2px;font-size:13px;color:var(--dim);overflow-x:auto;scrollbar-width:none;white-space:nowrap}
 .menu::-webkit-scrollbar{display:none}
-.menu a{color:var(--dim);padding:7px 10px;border-radius:10px;text-decoration:none;transition:.15s}
-.menu a:hover,.menu a.active{color:var(--green);background:rgba(20,80,63,.08)}
-body.dark .menu a:hover,body.dark .menu a.active{background:rgba(255,255,255,.07)}
-#theme{flex:0 0 auto;width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);
-  background:var(--card);color:var(--ink);border-radius:12px;cursor:pointer;font-size:15px;box-shadow:var(--shadow-sm)}
+.menu a{padding:7px 9px;border-radius:8px;transition:.2s}
+.menu a:hover,.menu a.on{background:var(--card2);color:var(--ink)}
+#theme{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;flex:0 0 auto;transition:.2s}
 #theme:hover{border-color:var(--gold);color:var(--gold)}
+#bar{position:absolute;left:0;right:0;bottom:-1px;height:2px;pointer-events:none}
+#bar i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--green2));transform-origin:right;transform:scaleX(0);box-shadow:0 0 10px rgba(184,137,54,.55)}
 
-header{position:relative;text-align:center;overflow:hidden;
-  padding:clamp(40px,6.5vw,68px) 16px clamp(30px,4.5vw,48px);
-  background:radial-gradient(560px 240px at 50% -20%,rgba(20,80,63,.16),transparent 70%),
-             linear-gradient(180deg,var(--bg2),var(--bg));
-  border-bottom:1px solid var(--line)}
-body.dark header{background:radial-gradient(560px 240px at 50% -20%,rgba(124,198,168,.14),transparent 70%),
-                 linear-gradient(180deg,var(--bg2),var(--bg))}
-header::before{content:"";position:absolute;inset:0;background-image:var(--pattern);pointer-events:none}
-header > *{position:relative;z-index:1}
-.photo{display:block;width:clamp(106px,22vw,132px);height:clamp(106px,22vw,132px);
-  margin:0 auto;border-radius:50%;object-fit:cover;object-position:78% 28%;
-  border:3px solid var(--gold);background:var(--card);
-  box-shadow:0 12px 32px -10px rgba(0,0,0,.38),0 0 0 7px rgba(181,138,52,.12)}
-header h1{margin:16px 0 4px;font-size:clamp(23px,4.5vw,34px);font-weight:800;color:var(--green);line-height:1.4}
-header .sub{color:var(--dim);font-size:clamp(13px,2vw,15px);max-width:640px;margin:0 auto}
-.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
-.badge{font-size:11.5px;padding:4px 12px;border-radius:999px;color:var(--gold);
-  border:1px solid rgba(181,138,52,.42);background:rgba(181,138,52,.08)}
-.top-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-
-main{max-width:1040px;margin:0 auto;padding:clamp(14px,3.5vw,28px) clamp(14px,3.5vw,28px) 72px}
-section{margin-top:clamp(28px,4.5vw,48px);scroll-margin-top:78px}
-section h2{position:relative;margin:0 0 16px;padding-right:16px;
-  font-size:clamp(17px,2.8vw,21px);font-weight:800;color:var(--green)}
-section h2::before{content:"";position:absolute;right:0;top:.28em;bottom:.28em;width:4px;border-radius:4px;
-  background:linear-gradient(180deg,var(--gold),var(--green2))}
-p{margin:0 0 12px}
-.muted{color:var(--dim);font-size:14px}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:12px;
-  font-weight:700;font-size:14px;color:#fff;text-decoration:none;
-  background:linear-gradient(180deg,var(--green2),var(--green));box-shadow:var(--shadow-sm);transition:.15s}
-.btn:hover{filter:brightness(1.07);transform:translateY(-1px);text-decoration:none}
+header{position:relative;text-align:center;padding:46px 16px 38px;border-bottom:1px solid var(--line);
+  background:radial-gradient(620px 260px at 50% 0,rgba(184,137,54,.15),transparent 70%)}
+header::after{content:"";position:absolute;left:50%;top:44px;transform:translateX(-50%);width:190px;height:190px;border-radius:50%;
+  background:radial-gradient(circle,rgba(184,137,54,.28),transparent 68%);filter:blur(12px);pointer-events:none;z-index:0}
+.photo{position:relative;z-index:2;width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:78% 28%;margin:0 auto 16px;padding:3px;
+  background:var(--card);border:1px solid var(--line);
+  box-shadow:0 0 0 6px rgba(184,137,54,.12),0 14px 36px -10px rgba(10,30,22,.45),0 0 32px rgba(184,137,54,.28);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.photo:hover{transform:scale(1.04);box-shadow:0 0 0 7px rgba(184,137,54,.16),0 18px 44px -10px rgba(10,30,22,.5),0 0 40px rgba(184,137,54,.36)}
+h1{margin:0 0 6px;font-size:clamp(23px,4.4vw,34px);font-weight:800;color:var(--green);line-height:1.3}
+.lead{max-width:620px;margin:0 auto 14px;color:var(--dim);font-size:14px}
+.tags{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+.tag{font-size:11.5px;padding:4px 11px;border-radius:99px;border:1px solid rgba(184,137,54,.42);color:var(--gold);background:rgba(184,137,54,.08)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 18px;border-radius:10px;font-size:13.5px;font-weight:700;
+  color:#fff;background:linear-gradient(180deg,var(--green2),var(--green));box-shadow:0 6px 18px -8px rgba(15,61,46,.6);position:relative;overflow:hidden;transition:transform .2s,filter .2s}
 body.dark .btn{color:#06130f}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.07)}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.3),transparent);
+  transform:translateX(-160%) skewX(-18deg);transition:transform .7s var(--ease)}
+.btn:hover::after{transform:translateX(280%) skewX(-18deg)}
 
-.news-box{background:var(--card);border:1px solid var(--line);border-right:4px solid var(--gold);
-  border-radius:14px;padding:14px 16px;margin-bottom:12px;box-shadow:var(--shadow-sm);transition:.18s}
-.news-box:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
-.news-box .date{display:inline-block;margin-bottom:7px;padding:2px 10px;border-radius:999px;
-  font-size:11.5px;color:var(--gold);background:rgba(181,138,52,.1);border:1px solid rgba(181,138,52,.28)}
-.news-box h3{margin:0 0 5px;font-size:15.5px;color:var(--green)}
-.news-box p{margin:0;color:var(--dim);font-size:14px}
+main{max-width:1060px;margin:0 auto;padding:0 16px}
+section{padding:36px 0;scroll-margin-top:70px}
+section+section{border-top:1px solid var(--line)}
+h2{margin:0 0 16px;padding-right:14px;position:relative;font-size:clamp(17px,2.6vw,20px);font-weight:800;color:var(--green)}
+h2::before{content:"";position:absolute;right:0;top:.25em;bottom:.25em;width:4px;border-radius:4px;background:linear-gradient(180deg,var(--gold),var(--green2))}
+.prose{max-width:740px;color:var(--dim);line-height:1.95}
+.prose p{margin:0 0 12px}
 
-.slider{position:relative;border-radius:18px;overflow:hidden;background:var(--card);
-  border:1px solid var(--line);box-shadow:var(--shadow)}
-.slider-track{position:relative;height:clamp(220px,42vw,340px)}
-.slider img{display:none;width:100%;height:100%;object-fit:cover;object-position:78% 28%}
-.slider img.on{display:block;animation:slideFade .55s ease both}
-@keyframes slideFade{from{opacity:0}to{opacity:1}}
-.slider .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;text-align:center;
-  font-size:13px;color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));text-shadow:0 1px 2px rgba(0,0,0,.5)}
-.dots{display:flex;gap:6px;justify-content:center;padding:10px;background:var(--card)}
-.dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
-.dots button.on{background:var(--gold);width:22px;border-radius:99px}
+.news-box{background:var(--card);border:1px solid var(--line);border-right:4px solid var(--gold);border-radius:var(--r);padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.news-box .date{display:inline-block;font-size:11.5px;color:var(--gold);background:rgba(184,137,54,.1);border:1px solid rgba(184,137,54,.28);padding:2px 10px;border-radius:99px;margin-bottom:6px}
+.news-box h3{margin:0 0 4px;font-size:15px;color:var(--green)}
+.news-box p{margin:0;font-size:13.5px;color:var(--dim)}
 
-details.acc{background:var(--card);border:1px solid var(--line);border-radius:14px;
-  margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow-sm)}
-details.acc > summary{display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding:13px 16px;cursor:pointer;list-style:none;font-weight:700;font-size:14.5px;color:var(--green)}
-details.acc > summary::-webkit-details-marker{display:none}
-details.acc > summary::after{content:"▾";color:var(--gold);font-size:12px;transition:transform .2s}
-details.acc[open] > summary{background:rgba(20,80,63,.06);border-bottom:1px solid var(--line)}
-body.dark details.acc[open] > summary{background:rgba(255,255,255,.04)}
-details.acc[open] > summary::after{transform:rotate(180deg)}
+.search{position:relative;margin-bottom:14px}
+.search input{width:100%;padding:10px 38px 10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:13.5px}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--ring)}
+.search svg{position:absolute;right:12px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--dim);pointer-events:none}
+.minis{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.mini{padding:6px 12px;border-radius:9px;border:1px solid var(--line);background:var(--card);font-size:12px;color:var(--dim)}
+.mini:hover{border-color:var(--gold);color:var(--ink)}
 
-.voice-search{width:100%;margin:4px 0 14px;padding:12px 14px 12px 42px;border-radius:12px;
-  border:1px solid var(--line);background-color:var(--card);color:var(--ink);font-family:inherit;font-size:14px;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%235c6f66' stroke-width='1.8'%3E%3Ccircle cx='7' cy='7' r='4.5'/%3E%3Cpath d='M10.5 10.5 14 14'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-position:left 14px center}
-.voice-search:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--ring)}
+.acc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px;overflow:hidden;box-shadow:var(--shadow);transition:border-color .25s,box-shadow .25s}
+.acc.open{border-color:rgba(184,137,54,.55);box-shadow:0 16px 36px -18px rgba(184,137,54,.4)}
+.acc-head{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:13px 16px;font-weight:700;font-size:14px;color:var(--green);text-align:right;transition:background .2s}
+.acc-head:hover{background:var(--card2)}
+.acc.open .acc-head{border-bottom:1px solid var(--line);background:var(--card2)}
+.sum-l{display:flex;align-items:center;gap:9px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.cnt{font-size:11.5px;font-weight:500;color:var(--dim)}
+.arr{color:var(--dim);transition:transform .3s var(--ease)}
+.acc.open .arr{transform:rotate(180deg)}
+.acc-panel{max-height:0;opacity:0;overflow:hidden;transition:max-height .45s var(--ease),opacity .3s ease}
+.acc.open .acc-panel{max-height:2500px;opacity:1}
+.acc-inner{clip-path:inset(0 100% 0 0);transition:clip-path .5s var(--ease)}
+.acc.open .acc-inner{clip-path:inset(0 0 0 0)}
 
-.voice-list{display:grid;gap:8px;padding:12px 14px;max-height:400px;overflow:auto}
-.voice-item{display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);
-  font-size:14px;cursor:pointer;transition:.15s}
-.voice-item:hover{border-color:rgba(181,138,52,.5);background:var(--card)}
-.voice-item small{color:var(--dim);font-size:12px;white-space:nowrap}
-.voice-item.on{border-color:var(--gold);background:var(--card);font-weight:700}
-.voice-item img{width:54px;height:40px;object-fit:cover;border-radius:8px;flex:0 0 auto}
+.voice-list{display:grid}
+.voice-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;border-bottom:1px solid var(--line);cursor:pointer;transition:.2s}
+.voice-item:last-child{border-bottom:none}
+.voice-item:hover{background:var(--card2)}
+.voice-item.on{background:rgba(184,137,54,.1);box-shadow:inset 3px 0 0 var(--gold)}
+.voice-item span{display:block;font-size:13.5px;font-weight:600;color:var(--ink)}
+.voice-item .sum{font-size:12px;font-weight:400;color:var(--dim);line-height:1.7;margin-top:2px}
+.voice-item small{font-size:11.5px;color:var(--dim);white-space:nowrap;flex:0 0 auto}
+.voice-item.on span{color:var(--green)}
 
-.player-bar{position:sticky;bottom:12px;z-index:5;margin-top:16px;padding:12px 14px;
-  background:var(--card);border:1px solid rgba(181,138,52,.5);border-radius:16px;box-shadow:var(--shadow)}
-.now{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:14px;font-weight:700;color:var(--green)}
-.now::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,52,.18)}
-audio{display:block;width:100%;height:42px;border-radius:10px}
+.player-bar{position:sticky;bottom:10px;z-index:30;margin-top:16px;padding:12px 14px;border-radius:var(--r);
+  background:var(--card);border:1px solid rgba(184,137,54,.5);box-shadow:var(--shadow)}
+.player-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.now{font-size:12.5px;color:var(--dim);margin-bottom:2px}
+.title{font-size:13.5px;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctrl{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+.c-btn{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;font-size:12px;color:var(--dim)}
+.c-btn:hover{border-color:var(--gold);color:var(--gold)}
+.c-main{width:36px;height:36px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:14px}
+body.dark .c-main{color:#06130f}
+audio{width:100%;height:36px;border-radius:8px;display:block}
+.pfoot{display:flex;justify-content:space-between;align-items:center;margin-top:8px;gap:8px;flex-wrap:wrap}
+.speeds{display:flex;gap:4px}
+.sp{padding:3px 8px;border-radius:7px;border:1px solid var(--line);font-size:11px;color:var(--dim)}
+.sp.on{background:var(--green);color:#fff;border-color:var(--green)}
+body.dark .sp.on{color:#06130f}
 
-ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-ul.list li{display:flex;align-items:flex-start;gap:10px;background:var(--card);
-  border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14.5px;box-shadow:var(--shadow-sm)}
-ul.list li::before{content:"◆";color:var(--gold);font-size:10px;line-height:2.3}
+.slider{position:relative;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid rgba(184,137,54,.35);
+  box-shadow:0 1px 2px rgba(10,30,22,.06),0 24px 54px -24px rgba(10,30,22,.55),0 0 0 6px rgba(184,137,54,.07)}
+.slider-track{position:relative;aspect-ratio:16/9;background:var(--card2);touch-action:pan-y}
+.slider-track img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transform:scale(1.02);transition:opacity .8s var(--ease)}
+.slider-track img.on{opacity:1;animation:kb 7s ease-out both}
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.09)}}
+.cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:46px 16px 14px;color:#fff;font-size:13px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.7);
+  background:linear-gradient(180deg,transparent,rgba(0,0,0,.78));pointer-events:none}
+.dots{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:3}
+.dots button{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.5);padding:0;transition:.25s}
+.dots button.on{width:22px;border-radius:99px;background:#fff}
+.s-nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center;font-size:17px;z-index:3;backdrop-filter:blur(4px)}
+.s-prev{right:10px}.s-next{left:10px}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:8px;padding:10px}
+.thumbs img{width:100%;height:78px;object-fit:cover;border-radius:8px;border:1px solid var(--line);cursor:pointer;transition:.2s}
+.thumbs img.on,.thumbs img:hover{border-color:var(--gold);transform:translateY(-2px)}
 
-.toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%) translateY(12px);
-  background:var(--green);color:#fff;padding:9px 16px;border-radius:12px;font-size:13px;
-  opacity:0;pointer-events:none;transition:.25s;z-index:90;max-width:90vw;text-align:center}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,10,8,.93);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.25s;padding:16px}
+.lb.open{opacity:1;pointer-events:auto}
+.lb img{max-width:94vw;max-height:78vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.8)}
+.lb .x{position:absolute;top:14px;left:14px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;font-size:20px}
+.lb .cap2{color:#e9efe9;font-size:13px;margin-top:10px;text-align:center}
 
-footer{position:relative;margin-top:56px;padding:32px 16px;text-align:center;
-  color:rgba(255,255,255,.86);font-size:13px;line-height:2;overflow:hidden;
-  background:linear-gradient(180deg,var(--green),#0c3529)}
-body.dark footer{background:linear-gradient(180deg,#0d2c24,#071a15)}
-footer::before{content:"";position:absolute;inset:0;background-image:var(--pattern);opacity:.7}
-footer > *{position:relative;z-index:1}
-footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4)}
-
-#top{position:fixed;left:16px;bottom:16px;z-index:70;width:44px;height:44px;display:none;place-items:center;
-  border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);
-  font-size:18px;cursor:pointer;box-shadow:var(--shadow)}
-#top.show{display:grid}
-#top:hover{border-color:var(--gold);color:var(--gold)}
-
-.reveal{opacity:0;transform:translateY(14px)}
-.reveal.in{opacity:1;transform:none;transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
-
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .reveal{opacity:1!important;transform:none!important}
-}
-@media (max-width:600px){
-  body{font-size:15.5px}
-  nav{padding:9px 12px}
-  .brand{font-size:13px}
-  main{padding-left:14px;padding-right:14px}
-  .toast{bottom:80px}
-}
-  /* ===== افکت‌های نورانی ===== */
-body::before{
-  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
-  background:
-    radial-gradient(900px 420px at 85% -10%, rgba(184,138,68,.14), transparent 70%),
-    radial-gradient(760px 380px at 10% 18%, rgba(15,61,46,.10), transparent 70%);
-}
-body.dark::before{
-  background:
-    radial-gradient(900px 420px at 85% -10%, rgba(220,181,106,.14), transparent 70%),
-    radial-gradient(760px 380px at 10% 18%, rgba(111,194,161,.10), transparent 70%);
-}
-header{position:relative}
-header::after{
-  content:""; position:absolute; left:50%; top:50px; transform:translateX(-50%);
-  width:200px; height:200px; border-radius:50%; pointer-events:none; z-index:0;
-  background:radial-gradient(circle, rgba(184,138,68,.28), transparent 68%);
-  filter:blur(10px);
-}
-.photo,.avatar{
-  position:relative; z-index:2;
-  box-shadow:0 0 0 6px rgba(184,138,68,.12),0 14px 36px -10px rgba(10,30,22,.45),0 0 32px rgba(184,138,68,.28);
-}
-.btn-main::after{
-  content:""; position:absolute; top:0; bottom:0; width:45%;
-  background:linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent);
-  transform:translateX(-160%) skewX(-18deg);
-  transition:transform .7s ease;
-}
-.btn-main:hover::after{transform:translateX(280%) skewX(-18deg)}
-.slider{
-  border:1px solid rgba(184,138,68,.35);
-  box-shadow:0 1px 2px rgba(10,30,22,.06),0 24px 54px -24px rgba(10,30,22,.55),0 0 0 6px rgba(184,138,68,.07);
-}
-details.acc[open]{
-  border-color:rgba(184,138,68,.5);
-  box-shadow:0 16px 36px -18px rgba(184,138,68,.4);
-}
-.voice-item.on{
-  box-shadow:inset 3px 0 0 var(--gold), 0 8px 22px -12px rgba(184,138,68,.45);
-}
+ul.list{list-style:none;padding:0;margin:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+ul.list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14px;color:var(--dim)}
+ul.list li::before{content:"◆ ";color:var(--gold);font-size:10px}
+footer{padding:24px 16px;border-top:1px solid var(--line);background:var(--card);font-size:12.5px;color:var(--dim);text-align:center;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;background:radial-gradient(closest-side,rgba(184,137,54,.2),transparent 70%);pointer-events:none}
+#top{position:fixed;left:14px;bottom:14px;z-index:80;width:38px;height:38px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s}
+#top.show{opacity:1;pointer-events:auto}
+.toast{position:fixed;bottom:88px;left:50%;transform:translate(-50%,10px);background:var(--ink);color:var(--bg);padding:8px 15px;border-radius:10px;font-size:12.5px;opacity:0;pointer-events:none;transition:.25s;z-index:110;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:600px){.brand{display:none}.nav-in{padding:0 12px}main{padding:0 12px}.slider-track{aspect-ratio:4/3}}
 </style>
 </head>
 <body>
 
 <nav>
-  <div class="brand">آیت‌الله علی رستمی</div>
-  <div class="menu">
-    <a href="#about">معرفی</a>
-    <a href="#news">اخبار</a>
-    <a href="#audio">صوت</a>
-    <a href="#gallery">تصاویر</a>
-    <a href="#topics">محورها</a>
-    <a href="#contact">ارتباط</a>
+  <div class="nav-in">
+    <a class="brand" href="#">آیت‌الله علی رستمی</a>
+    <div class="menu" id="menu">
+      <a href="#about" class="on">معرفی</a>
+      <a href="#news">اخبار</a>
+      <a href="#audio">صوت</a>
+      <a href="#gallery">تصاویر</a>
+      <a href="#topics">محورها</a>
+      <a href="#contact">ارتباط</a>
+    </div>
+    <button id="theme" aria-label="تغییر تم">🌙</button>
   </div>
-  <button id="theme" aria-label="تغییر تم">🌙</button>
+  <div id="bar"><i></i></div>
 </nav>
 
 <header>
   <img class="photo" src="364b7310-0098-11f2-8057-db59a1c3bd34.png" alt="آیت‌الله علی رستمی">
   <h1>آیت‌الله علی رستمی</h1>
-  <div class="sub">مشهور به مدرس خراسانی · مدرس درس خارج فلسفه، فقه و اصول در حوزه علمیه خراسان</div>
-  <div class="badges">
-    <span class="badge">حکمت متعالیه</span>
-    <span class="badge">درس خارج</span>
-    <span class="badge">معارف اهل‌بیت</span>
-    <span class="badge">پاسخ به شبهات</span>
+  <p class="lead">مشهور به مدرس خراسانی · مدرس درس خارج فلسفه، فقه و اصول در حوزه علمیه خراسان</p>
+  <div class="tags">
+    <span class="tag">حکمت متعالیه</span>
+    <span class="tag">درس خارج</span>
+    <span class="tag">معارف اهل‌بیت</span>
+    <span class="tag">پاسخ به شبهات</span>
   </div>
-  <div class="top-links">
-    <a class="btn" href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال ایتا (maaref7)</a>
-  </div>
+  <a class="btn" href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال رسمی ایتا (maaref7)</a>
 </header>
 
 <main>
   <section id="about">
     <h2>معرفی</h2>
-    <p>آیت‌الله علی رستمی، مشهور به مدرس خراسانی، از مدرسان فعال درس خارج فلسفه، فقه و اصول در حوزه علمیه خراسان هستند. ایشان با تمرکز بر حکمت متعالیه، وجودشناسی، خداشناسی و معارف اهل‌بیت علیهم‌السلام، به تدریس مباحث عمیق عقلی و نقلی اشتغال دارند.</p>
-    <p>آیت‌الله رستمی علاوه بر تدریس دروس عالی حوزه، در مدرسه تاریخی پریزاد حرم مطهر رضوی به پاسخگویی به سؤالات مردمی و برگزاری حلقه‌های معرفت می‌پردازند. جلسات ایشان ترکیبی از مباحث فلسفی، معرفت‌شناسی و پاسخ به شبهات روز است و فایل‌های صوتی و خلاصه جلسات در کانال ایتا منتشر می‌شود.</p>
-    <p>رویکرد علمی ایشان بر ترکیب عقل و نقل، دقت در نقل روایات و توجه به عمل همراه با علم استوار است. ایشان در درس‌های خود بر مسائلی چون معرفت‌شناسی، فقر وجودی، معاد جسمانی و ولایت فقیه تأکید دارند.</p>
+    <div class="prose">
+      <p>آیت‌الله علی رستمی، مشهور به مدرس خراسانی، از مدرسان فعال درس خارج فلسفه، فقه و اصول در حوزه علمیه خراسان هستند. ایشان با تمرکز بر حکمت متعالیه، وجودشناسی، خداشناسی و معارف اهل‌بیت علیهم‌السلام، به تدریس مباحث عمیق عقلی و نقلی اشتغال دارند.</p>
+      <p>آیت‌الله رستمی علاوه بر تدریس دروس عالی حوزه، در مدرسه تاریخی پریزاد حرم مطهر رضوی به پاسخگویی به سؤالات مردمی و برگزاری حلقه‌های معرفت می‌پردازند. جلسات ایشان ترکیبی از مباحث فلسفی، معرفت‌شناسی و پاسخ به شبهات روز است و فایل‌های صوتی و خلاصه جلسات در کانال ایتا منتشر می‌شود.</p>
+      <p>رویکرد علمی ایشان بر ترکیب عقل و نقل، دقت در نقل روایات و توجه به عمل همراه با علم استوار است. ایشان در درس‌های خود بر مسائلی چون معرفت‌شناسی، فقر وجودی، معاد جسمانی و ولایت فقیه تأکید دارند.</p>
+    </div>
   </section>
 
   <section id="news">
     <h2>اخبار و اطلاعیه‌ها</h2>
-    <div class="news-box">
-      <div class="date">۱۴۰۴/۰۹/۲۶</div>
-      <h3>برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی</h3>
-      <p>نشست هفتگی با موضوع معرفت‌شناسی و پاسخ به شبهات روز برگزار شد.</p>
-    </div>
-    <div class="news-box">
-      <div class="date">۱۴۰۴/۰۹/۲۰</div>
-      <h3>انتشار فایل صوتی جلسه جدید</h3>
-      <p>فایل صوتی جلسه سوم از سلسله مباحث فقر وجودی در کانال ایتا منتشر شد.</p>
-    </div>
+    <div class="news-box"><div class="date">۱۴۰۴/۰۹/۲۶</div><h3>برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی</h3><p>نشست هفتگی با موضوع معرفت‌شناسی و پاسخ به شبهات روز برگزار شد.</p></div>
+    <div class="news-box"><div class="date">۱۴۰۴/۰۹/۲۰</div><h3>انتشار فایل صوتی جلسه جدید</h3><p>فایل صوتی جلسه سوم از سلسله مباحث فقر وجودی در کانال ایتا منتشر شد.</p></div>
   </section>
 
   <section id="audio">
-    <h2>صوت دروس و جلسات</h2>
-    <p class="muted">روی هر دسته بزن تا باز شود؛ با کادر زیر سریع جست‌وجو کن:</p>
-    <input class="voice-search" id="voiceSearch" type="search" placeholder="جست‌وجوی صوت، موضوع یا جلسه…">
+    <h2>آرشیو کشویی دروس و صوت</h2>
+    <div class="search">
+      <input id="voiceSearch" type="search" placeholder="جست‌وجو در عنوان، خلاصه یا دسته…">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    </div>
+    <div class="minis">
+      <button class="mini" id="openAll">باز کردن همه</button>
+      <button class="mini" id="closeAll">بستن همه</button>
+    </div>
     <div id="voiceCategories"></div>
     <div class="player-bar">
-      <div class="now" id="nowPlaying">فایلی انتخاب نشده — روی یکی از جلسات بزن</div>
+      <div class="player-top">
+        <div style="min-width:0">
+          <div class="now" id="nowPlaying">آمادهٔ پخش</div>
+          <div class="title" id="pTitle">فایلی انتخاب نشده — روی یک جلسه بزنید</div>
+        </div>
+        <div class="ctrl">
+          <button class="c-btn" id="prevBtn" title="قبلی">⏭</button>
+          <button class="c-main" id="playBtn" title="پخش/توقف">▶</button>
+          <button class="c-btn" id="nextBtn" title="بعدی">⏮</button>
+        </div>
+      </div>
       <audio id="mainAudio" controls preload="none"></audio>
+      <div class="pfoot">
+        <div class="speeds" id="speeds">
+          <button class="sp" data-s="0.75">۰.۷۵×</button>
+          <button class="sp on" data-s="1">۱×</button>
+          <button class="sp" data-s="1.25">۱.۲۵×</button>
+          <button class="sp" data-s="1.5">۱.۵×</button>
+        </div>
+        <span id="pCount" style="font-size:11.5px;color:var(--dim)"></span>
+      </div>
     </div>
   </section>
 
   <section id="gallery">
     <h2>تصاویر</h2>
     <div class="slider" id="slider">
-      <div class="slider-track" id="sliderTrack">
-        <img class="on" src="364b7310-0098-11f2-8057-db59a1c3bd34.png" alt="نشست علمی حلقه معرفت">
-      </div>
-      <div class="cap" id="slideCap">نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی</div>
+      <div class="slider-track" id="sliderTrack"></div>
+      <div class="cap" id="slideCap"></div>
+      <button class="s-nav s-prev" id="sPrev" aria-label="تصویر قبلی">›</button>
+      <button class="s-nav s-next" id="sNext" aria-label="تصویر بعدی">‹</button>
       <div class="dots" id="dots"></div>
     </div>
-    <details class="acc" style="margin-top:12px">
-      <summary>مشاهده همه تصاویر (کشویی)</summary>
-      <div class="voice-list" id="allPhotos"></div>
-    </details>
+    <div class="acc" style="margin-top:12px" id="galleryAcc">
+      <button class="acc-head" type="button">
+        <span class="sum-l"><span class="dot"></span>مشاهده همه تصاویر (کشویی)</span>
+        <span class="arr">▾</span>
+      </button>
+      <div class="acc-panel"><div class="acc-inner"><div class="thumbs" id="allPhotos"></div></div></div>
+    </div>
   </section>
 
   <section id="topics">
     <h2>محورهای مورد تأکید</h2>
     <ul class="list">
-      <li>معرفت‌شناسی</li>
-      <li>فقر وجودی</li>
-      <li>معاد جسمانی</li>
-      <li>ولایت فقیه</li>
-      <li>حکمت متعالیه و وجودشناسی</li>
-      <li>خداشناسی و معارف اهل‌بیت علیهم‌السلام</li>
-      <li>پاسخ به شبهات روز</li>
+      <li>معرفت‌شناسی</li><li>فقر وجودی</li><li>معاد جسمانی</li><li>ولایت فقیه</li>
+      <li>حکمت متعالیه و وجودشناسی</li><li>خداشناسی و معارف اهل‌بیت</li><li>پاسخ به شبهات روز</li>
     </ul>
   </section>
 
   <section id="contact">
     <h2>ارتباط</h2>
-    <p class="muted">برای دریافت فایل‌های صوتی و اطلاع از برنامهٔ جلسات:</p>
-    <div class="top-links" style="justify-content:flex-start">
-      <a class="btn" href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال ایتا (maaref7)</a>
-    </div>
+    <p class="lead" style="margin:0 0 12px">برای دریافت صوت‌ها و اطلاع از برنامه جلسات:</p>
+    <a class="btn" href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال رسمی ایتا (maaref7)</a>
   </section>
 </main>
 
-<footer>
-  پایگاه اطلاع‌رسانی آیت‌الله علی رستمی (مدرس خراسانی) · ساخته‌شده با HTML و CSS
-</footer>
-
-<button id="top" aria-label="برگشت به بالا">↑</button>
+<footer>پایگاه اطلاع‌رسانی آیت‌الله علی رستمی (مدرس خراسانی)</footer>
+<button id="top" aria-label="بالا">↑</button>
 <div class="toast" id="toast"></div>
+<div class="lb" id="lb"><button class="x" id="lbX" aria-label="بستن">×</button><div><img id="lbImg" alt=""><div class="cap2" id="lbCap"></div></div></div>
 
 <script>
-(function () {
-  'use strict';
-
-  const $ = id => document.getElementById(id);
-
-  /* تم روشن/تاریک */
-  const th = $('theme');
-  th.onclick = () => {
-    document.body.classList.toggle('dark');
-    const dark = document.body.classList.contains('dark');
-    th.textContent = dark ? '☀️' : '🌙';
-    localStorage.setItem('rostami_theme', dark ? 'dark' : 'light');
-  };
-  if (localStorage.getItem('rostami_theme') === 'dark') {
-    document.body.classList.add('dark');
-    th.textContent = '☀️';
-  }
-
-  /* دکمه بالا */
-  const topBtn = $('top');
-  addEventListener('scroll', () => topBtn.classList.toggle('show', scrollY > 350));
-  topBtn.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
-
-  /* پیام کوچک */
-  const toastEl = $('toast');
-  let toastT = 0;
-  function toast(msg) {
-    toastEl.textContent = msg;
-    toastEl.classList.add('show');
-    clearTimeout(toastT);
-    toastT = setTimeout(() => toastEl.classList.remove('show'), 2200);
-  }
-
-  /* ===== داده‌های تصاویر =====
-     برای افزودن عکس جدید: فایل را در گیت‌هاب کنار index.html آپلود کن و یک خط با src و cap اضافه کن */
-const SVG_ART = (title, sub, c1, c2) =>
-  "data:image/svg+xml;utf8," + encodeURIComponent(
-`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'>
-<defs>
-<linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
-<stop offset='0' stop-color='${c1}'/><stop offset='1' stop-color='${c2}'/>
-</linearGradient>
-<pattern id='p' width='64' height='64' patternUnits='userSpaceOnUse'>
-<path d='M32 4 60 32 32 60 4 32Z' fill='none' stroke='#ffffff' stroke-opacity='.12' stroke-width='1.5'/>
-<circle cx='32' cy='32' r='6' fill='none' stroke='#d8b36a' stroke-opacity='.4'/>
-</pattern>
-</defs>
-<rect width='1280' height='720' fill='url(#g)'/>
-<rect width='1280' height='720' fill='url(#p)'/>
-<rect x='440' y='130' width='400' height='460' rx='16' fill='#000' fill-opacity='.18'/>
-<path d='M640 200c48 48 72 90 72 138a72 72 0 0 1-144 0c0-48 24-90 72-138z' fill='#d8b36a' fill-opacity='.9'/>
-<rect x='588' y='395' width='104' height='86' rx='10' fill='#faf8f3' fill-opacity='.92'/>
-<rect x='622' y='435' width='36' height='46' rx='6' fill='${c2}'/>
-<text x='640' y='540' text-anchor='middle' font-family='Vazirmatn,Tahoma' font-size='34' font-weight='700' fill='#ffffff'>${title}</text>
-<text x='640' y='584' text-anchor='middle' font-family='Vazirmatn,Tahoma' font-size='20' fill='#f1e6cf'>${sub}</text>
-</svg>`);
+(function(){
+'use strict';
+const $ = id => document.getElementById(id);
 
 const PHOTOS = [
-  { src: "364b7310-0098-11f2-8057-db59a1c3bd34.png", cap: "نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی" },
-  { src: SVG_ART("مدرسهٔ پریزاد رضوی", "حلقه‌های معرفت و پاسخ به سؤالات", "#0f3d2e", "#082219"), cap: "مدرسهٔ پریزاد رضوی — حرم مطهر رضوی" },
-  { src: SVG_ART("درس خارج فلسفه", "حکمت متعالیه و وجودشناسی", "#1d3557", "#0d1b2a"), cap: "درس خارج فلسفه متعالیه" },
-  { src: SVG_ART("پاسخ به شبهات", "معرفت‌شناسی و شبهات روز", "#4a2c2a", "#241514"), cap: "جلسات پاسخ به شبهات روز" },
-  { src: SVG_ART("خارج اصول فقه", "مباحث الفاظ و دلالت‌ها", "#2f4a3a", "#14231b"), cap: "درس خارج اصول فقه" }
   { src: "88dd9cf0-f334-11f1-9d3a-bf5573a701ec.png", cap: "دیدار و گفت‌وگوی علمی" },
-{ src: "file_00000000769881f5b7debbfdc705cb16.png", cap: "کتاب «از فقر وجود تا معرفت حق»" },
-{ src: "c49a4c60-ee8a-11f1-b227-eb494b6e93de.png", cap: "نشست علمی «حلقه معرفت»" },
-{ src: "file_00000000e13c822f8cb37b4db774f7ed.png", cap: "جلسه درس خارج" },
-{ src: "file_00000000cb948210ad4a1ad6aeaac349.png", cap: "حضور در مدرسهٔ پریزاد رضوی" },
-{ src: "file_0000000091449210a55f3d6e8fdc9112.png", cap: "جلسه پرسش و پاسخ" },
-{ src: "file_0000000083888210862579846728e492.png", cap: "نشست علمی" },
+  { src: "file_00000000769881f5b7debbfdc705cb16.png", cap: "کتاب «از فقر وجود تا معرفت حق»" },
+  { src: "c49a4c60-ee8a-11f1-b227-eb494b6e93de.png", cap: "نشست علمی «حلقه معرفت»"},
+      { src: "file_00000000e13c822f8cb37b4db774f7ed.png", cap: "جلسه درس خارج" },
+  { src: "file_00000000cb948210ad4a1ad6aeaac349.png", cap: "حضور در مدرسهٔ پریزاد رضوی" },
+  { src: "file_0000000091449210a55f3d6e8fdc9112.png", cap: "جلسه پرسش و پاسخ" },
+  { src: "file_0000000083888210862579846728e492.png", cap: "نشست علمی" },
+  { src: "364b7310-0098-11f2-8057-db59a1c3bd34.png", cap: "نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی" }
 ];
 
-  /* ===== داده‌های صوت‌ها =====
-     برای افزودن صوت: فایل mp3 را کنار index.html آپلود کن و در items خط اضافه کن */
-  const VOICES = [
+const VOICES = [
   { cat: "مهدویت", items: [
     { t: "جلسه مهدویت — انتظار و وظایف منتظران", d: "۱۴۰۵/۰۹/۲۷", s: "حقیقت انتظار، آمادگی فردی و اجتماعی و وظایف منتظران در شرایط کنونی.", src: "audio-01.mp3" }
   ]},
@@ -432,191 +332,218 @@ const PHOTOS = [
     { t: "معرفت‌شناسی — معرفت حضوری و حصولی", d: "۱۴۰۵/۰۷/۱۷", s: "تفاوت معرفت حضوری و حصولی و کارکرد هرکدام در معارف دینی.", src: "audio-11.mp3" }
   ]}
 ];
-  /* ===== اسلایدر تصاویر (تعویض خودکار هر ۳ ثانیه) ===== */
-  (function slider() {
-    const track = $('sliderTrack');
-    const cap = $('slideCap');
-    const dots = $('dots');
-    if (!track) return;
 
-    track.innerHTML = '';
-    PHOTOS.forEach((p, i) => {
-      const im = document.createElement('img');
-      im.src = p.src;
-      im.alt = p.cap;
-      if (i === 0) im.classList.add('on');
-      track.appendChild(im);
+const th = $('theme');
+function setTheme(dark){
+  document.body.classList.toggle('dark', dark);
+  th.textContent = dark ? '☀️' : '🌙';
+  localStorage.setItem('rostami_theme', dark ? 'dark' : 'light');
+}
+th.onclick = () => setTheme(!document.body.classList.contains('dark'));
+setTheme(localStorage.getItem('rostami_theme') === 'dark');
+
+const bar = document.querySelector('#bar i'), topBtn = $('top');
+addEventListener('scroll', () => {
+  const h = document.documentElement;
+  bar.style.transform = 'scaleX(' + (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) + ')';
+  topBtn.classList.toggle('show', h.scrollTop > 360);
+}, { passive: true });
+topBtn.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+
+const toastEl = $('toast'); let toastT;
+function toast(msg){
+  toastEl.textContent = msg; toastEl.classList.add('show');
+  clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('show'), 2200);
+}
+
+function bindAcc(el){
+  const head = el.querySelector('.acc-head');
+  if (!head || el._b) return;
+  el._b = true;
+  head.addEventListener('click', () => el.classList.toggle('open'));
+}
+
+const wrap = $('voiceCategories'), search = $('voiceSearch');
+const audio = $('mainAudio'), pTitle = $('pTitle'), nowPlaying = $('nowPlaying'), playBtn = $('playBtn'), pCount = $('pCount');
+let flat = [], current = -1;
+VOICES.forEach(g => g.items.forEach(it => { it._cat = g.cat; flat.push(it); }));
+
+function renderVoices(q){
+  wrap.innerHTML = '';
+  q = (q || '').trim().toLowerCase();
+  let total = 0;
+
+  VOICES.forEach(group => {
+    const items = group.items.filter(it =>
+      !q || it.t.toLowerCase().includes(q) || group.cat.toLowerCase().includes(q) ||
+      (it.s || '').toLowerCase().includes(q) || (it.d || '').toLowerCase().includes(q)
+    );
+    if (!items.length) return;
+    total += items.length;
+
+    const acc = document.createElement('div');
+    acc.className = 'acc' + (q ? ' open' : '');
+
+    acc.innerHTML =
+      '<button class="acc-head" type="button">' +
+        '<span class="sum-l"><span class="dot"></span>' + group.cat + '<span class="cnt">(' + items.length + ' صوت)</span></span>' +
+        '<span class="arr">▾</span>' +
+      '</button>' +
+      '<div class="acc-panel"><div class="acc-inner"><div class="voice-list"></div></div></div>';
+
+    const list = acc.querySelector('.voice-list');
+
+    items.forEach(it => {
+      const idx = flat.indexOf(it);
+      const row = document.createElement('div');
+      row.className = 'voice-item' + (idx === current ? ' on' : '');
+      row.dataset.idx = idx;
+
+      const left = document.createElement('div');
+      const sp = document.createElement('span'); sp.textContent = it.t;
+      left.appendChild(sp);
+      if (it.s){
+        const ss = document.createElement('div'); ss.className = 'sum'; ss.textContent = it.s;
+        left.appendChild(ss);
+      }
+      const sm = document.createElement('small'); sm.textContent = it.d || '';
+      row.appendChild(left);
+      row.appendChild(sm);
+      row.onclick = () => playIdx(idx);
+      list.appendChild(row);
     });
 
-    const imgs = [...track.querySelectorAll('img')];
-    let idx = 0;
-
-    function show(n) {
-      idx = (n + imgs.length) % imgs.length;
-      imgs.forEach((im, i) => im.classList.toggle('on', i === idx));
-      cap.textContent = PHOTOS[idx] ? PHOTOS[idx].cap : '';
-      [...dots.children].forEach((b, i) => b.classList.toggle('on', i === idx));
-    }
-
-    dots.innerHTML = '';
-    PHOTOS.forEach((_, i) => {
-      const b = document.createElement('button');
-      b.type = 'button';
-      b.setAttribute('aria-label', 'تصویر ' + (i + 1));
-      if (i === 0) b.classList.add('on');
-      b.onclick = () => show(i);
-      dots.appendChild(b);
-    });
-
-    if (imgs.length > 1) setInterval(() => show(idx + 1), 3000);
-    if (PHOTOS[idx]) cap.textContent = PHOTOS[idx].cap;
-
-    const all = $('allPhotos');
-    if (all) {
-      all.innerHTML = '';
-      PHOTOS.forEach((p, i) => {
-        const d = document.createElement('div');
-        d.className = 'voice-item';
-        const sp = document.createElement('span');
-        sp.textContent = p.cap;
-        const im = document.createElement('img');
-        im.src = p.src;
-        im.alt = '';
-        d.appendChild(sp);
-        d.appendChild(im);
-        d.onclick = () => show(i);
-        all.appendChild(d);
-      });
-    }
-  })();
-/* ===== بخش صوت: کشویی + جست‌وجو + پخش‌کننده ===== */
-  (function voices() {
-    const wrap = $('voiceCategories');
-    const search = $('voiceSearch');
-    const player = $('mainAudio');
-    const now = $('nowPlaying');
-    if (!wrap || !player) return;
-
-    function render(q) {
-      wrap.innerHTML = '';
-      q = (q || '').trim().toLowerCase();
-      let total = 0;
-
-      VOICES.forEach(group => {
-        const items = group.items.filter(it =>
-          !q ||
-          it.t.toLowerCase().includes(q) ||
-          group.cat.toLowerCase().includes(q) ||
-          (it.d || '').toLowerCase().includes(q)
-        );
-        if (!items.length) return;
-        total += items.length;
-
-        const det = document.createElement('details');
-        det.className = 'acc';
-        if (q) det.open = true;
-
-        const sum = document.createElement('summary');
-        sum.textContent = group.cat + ' (' + items.length + ' صوت)';
-        det.appendChild(sum);
-
-        const list = document.createElement('div');
-        list.className = 'voice-list';
-  items.forEach(it => {
-    const row = document.createElement('div');
-    row.className = 'voice-item';
-
-    const box = document.createElement('div');
-    box.style.display = 'grid';
-    box.style.gap = '3px';
-    box.style.textAlign = 'right';
-    box.style.minWidth = '0';
-
-    const sp = document.createElement('span');
-    sp.textContent = it.t;
-    box.appendChild(sp);
-
-    if (it.s) {
-      const ss = document.createElement('span');
-      ss.textContent = it.s;
-      ss.style.fontSize = '12px';
-      ss.style.color = 'var(--dim)';
-      ss.style.lineHeight = '1.7';
-      ss.style.fontWeight = '400';
-      box.appendChild(ss);
-    }
-
-    const sm = document.createElement('small');
-    sm.textContent = it.d || '';
-    row.appendChild(box);
-    row.appendChild(sm);
-
-    row.onclick = () => {
-      wrap.querySelectorAll('.voice-item.on').forEach(x => x.classList.remove('on'));
-      row.classList.add('on');
-      now.textContent = group.cat + ' — ' + it.t;
-      player.src = it.src;
-      const p = player.play();
-      if (p && p.catch) p.catch(() => {
-        toast('فایل صوتی هنوز آپلود نشده است. برای شنیدن به کانال ایتا مراجعه کنید.');
-      });
-    };
-    list.appendChild(row);
+    wrap.appendChild(acc);
+    bindAcc(acc);
   });
 
-  det.appendChild(list);
-  wrap.appendChild(det);
-});
-      
+  if (!total) wrap.innerHTML = '<p style="color:var(--dim)">موردی پیدا نشد.</p>';
+}
 
-      if (!total) {
-        const p = document.createElement('p');
-        p.className = 'muted';
-        p.textContent = 'موردی پیدا نشد.';
-        wrap.appendChild(p);
-      }
-    }
+function markActive(){
+  wrap.querySelectorAll('.voice-item').forEach(r => {
+    r.classList.toggle('on', +r.dataset.idx === current);
+  });
+}
 
-    player.addEventListener('error', () => {
-      toast('فایل صوتی در مخزن پیدا نشد؛ فایل mp3 را کنار index.html آپلود کنید.');
-    });
+function playIdx(i){
+  if (i < 0 || i >= flat.length) return;
+  current = i;
+  const it = flat[i];
+  pTitle.textContent = it.t;
+  nowPlaying.textContent = it._cat + ' • ' + (it.d || '');
+  pCount.textContent = 'جلسهٔ ' + (i + 1) + ' از ' + flat.length;
+  markActive();
 
-    render('');
-    if (search) search.oninput = e => render(e.target.value);
-  })();
+  if (!it.src){
+    audio.removeAttribute('src'); audio.load();
+    toast('فایل صوتی هنوز آپلود نشده؛ در کانال ایتا بشنوید.');
+    return;
+  }
+  audio.src = it.src;
+  const p = audio.play();
+  if (p && p.catch) p.catch(() => toast('فایل «' + it.src + '» پیدا نشد؛ آن را کنار index.html آپلود کنید.'));
+}
 
-  /* ===== هایلایت منوی ناوبری با اسکرول ===== */
-  (function scrollSpy() {
-    const links = [...document.querySelectorAll('.menu a')];
-    const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-    if (!secs.length) return;
-    addEventListener('scroll', () => {
-      let cur = secs[0];
-      for (const s of secs) {
-        if (s.getBoundingClientRect().top <= 120) cur = s;
-      }
-      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id));
-    }, { passive: true });
-  })();
+playBtn.onclick = () => {
+  if (current < 0) playIdx(0);
+  else if (audio.paused) audio.play().catch(() => toast('صوت در دسترس نیست.'));
+  else audio.pause();
+};
+$('prevBtn').onclick = () => playIdx((current - 1 + flat.length) % flat.length);
+$('nextBtn').onclick = () => playIdx((current + 1) % flat.length);
+audio.onplay = () => playBtn.textContent = '⏸';
+audio.onpause = () => playBtn.textContent = '▶';
+audio.onended = () => { playBtn.textContent = '▶'; playIdx((current + 1) % flat.length); };
+audio.onerror = () => toast('فایل صوتی یافت نشد یا آپلود نشده است.');
 
-  /* ===== ظاهر شدن نرم بخش‌ها ===== */
-  (function reveal() {
-    if (!('IntersectionObserver' in window)) return;
-    const els = document.querySelectorAll('main section');
-    els.forEach(el => el.classList.add('reveal'));
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.classList.add('in');
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: .06, rootMargin: '0px 0px -30px 0px' });
-    els.forEach(el => io.observe(el));
-  })();
+$('speeds').onclick = e => {
+  const b = e.target.closest('.sp'); if (!b) return;
+  audio.playbackRate = +b.dataset.s;
+  $('speeds').querySelectorAll('.sp').forEach(x => x.classList.toggle('on', x === b));
+};
+search.oninput = e => renderVoices(e.target.value);
 
+$('openAll').onclick = () => wrap.querySelectorAll('.acc').forEach(a => a.classList.add('open'));
+$('closeAll').onclick = () => wrap.querySelectorAll('.acc').forEach(a => a.classList.remove('open'));
+
+(function(){
+  const track = $('sliderTrack'), cap = $('slideCap'), dots = $('dots'), thumbs = $('allPhotos'), slider = $('slider');
+  let idx = 0, timer = null;
+  track.innerHTML = ''; dots.innerHTML = ''; thumbs.innerHTML = '';
+PHOTOS.forEach((p, i) => {
+    const im = document.createElement('img');
+    im.src = p.src; im.alt = p.cap; im.loading = i === 0 ? 'eager' : 'lazy';
+    if (i === 0) im.classList.add('on');
+    track.appendChild(im);
+
+    const d = document.createElement('button');
+    d.type = 'button';
+    if (i === 0) d.classList.add('on');
+    d.onclick = () => show(i);
+    dots.appendChild(d);
+
+    const t = document.createElement('img');
+    t.src = p.src; t.alt = p.cap;
+    if (i === 0) t.classList.add('on');
+    t.onclick = () => show(i);
+    thumbs.appendChild(t);
+  });
+
+  const imgs = [...track.querySelectorAll('img')], ths = [...thumbs.querySelectorAll('img')];
+
+  function show(n){
+    idx = (n + imgs.length) % imgs.length;
+    imgs.forEach((im, i) => im.classList.toggle('on', i === idx));
+    [...dots.children].forEach((b, i) => b.classList.toggle('on', i === idx));
+    ths.forEach((t, i) => t.classList.toggle('on', i === idx));
+    cap.textContent = PHOTOS[idx] ? PHOTOS[idx].cap : '';
+    clearInterval(timer);
+    timer = setInterval(() => show(idx + 1), 3000);
+  }
+
+  $('sPrev').onclick = () => show(idx - 1);
+  $('sNext').onclick = () => show(idx + 1);
+
+  let sx = null;
+  slider.addEventListener('pointerdown', e => sx = e.clientX);
+  slider.addEventListener('pointerup', e => {
+    if (sx === null) return;
+    const dx = e.clientX - sx; sx = null;
+    if (Math.abs(dx) > 40) show(idx + (dx > 0 ? -1 : 1));
+  });
+  slider.addEventListener('pointercancel', () => sx = null);
+
+  bindAcc($('galleryAcc'));
+
+  const lb = $('lb'), lbImg = $('lbImg'), lbCap = $('lbCap');
+  slider.addEventListener('click', e => {
+    if (e.target.closest('button')) return;
+    if (!e.target.closest('img')) return;
+    lbImg.src = PHOTOS[idx].src; lbImg.alt = PHOTOS[idx].cap; lbCap.textContent = PHOTOS[idx].cap;
+    lb.classList.add('open');
+  });
+  $('lbX').onclick = () => lb.classList.remove('open');
+  lb.onclick = e => { if (e.target === lb) lb.classList.remove('open'); };
+  addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+  show(0);
+})();
+
+const links = [...document.querySelectorAll('.menu a')];
+const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+addEventListener('scroll', () => {
+  let cur = secs[0];
+  for (const s of secs) if (s.getBoundingClientRect().top <= 100) cur = s;
+  links.forEach(a => a.classList.toggle('on', cur && a.getAttribute('href') === '#' + cur.id));
+}, { passive: true });
+
+renderVoices('');
 })();
 </script>
 </body>
 </html>
 ```
+
+
+    
