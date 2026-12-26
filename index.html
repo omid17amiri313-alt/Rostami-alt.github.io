@@ -16,6 +16,17 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <style>
+  .aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.7}
+.aurora .a1{width:500px;height:500px;background:radial-gradient(circle,rgba(184,137,54,.5),transparent 70%);top:-150px;right:-100px;animation:d1 22s ease-in-out infinite}
+.aurora .a2{width:600px;height:600px;background:radial-gradient(circle,rgba(20,80,63,.4),transparent 70%);top:40%;left:-200px;animation:d2 28s ease-in-out infinite}
+.aurora .a3{width:450px;height:450px;background:radial-gradient(circle,rgba(184,137,54,.35),transparent 70%);bottom:-150px;right:20%;animation:d3 24s ease-in-out infinite}
+body.dark .aurora .a1{background:radial-gradient(circle,rgba(224,185,90,.28),transparent 70%)}
+body.dark .aurora .a2{background:radial-gradient(circle,rgba(124,198,168,.22),transparent 70%)}
+body.dark .aurora .a3{background:radial-gradient(circle,rgba(224,185,90,.24),transparent 70%)}
+@keyframes d1{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,30px) scale(1.1)}}
+@keyframes d2{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(50px,-40px) scale(1.15)}}
+@keyframes d3{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-30px,-30px) scale(1.08)}}
 :root{
   --bg:#f8f6f0;--card:#ffffff;--card2:#f1eee5;--ink:#17231e;--dim:#5a6c63;
   --line:rgba(15,61,46,.12);--green:#14503f;--green2:#1d6b54;--gold:#b88936;--gold2:#caa04c;
@@ -549,6 +560,7 @@ renderVoices('');
 })();
 </script>
 </body>
+  <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
 </html>
 ```
 
