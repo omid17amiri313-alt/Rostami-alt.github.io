@@ -5,11 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>آیت‌الله علی رستمی | مدرس خراسانی — پایگاه اطلاع‌رسانی</title>
-<meta name="description" content="پایگاه اطلاع‌رسانی آیت‌الله علی رستمی، مشهور به مدرس خراسانی؛ مدرس درس خارج فلسفه، فقه و اصول، صوت جلسات، اخبار و تصاویر.">
+<meta name="description" content="پایگاه اطلاع‌رسانی آیت‌الله علی رستمی، مشهور به مدرس خراسانی؛ مدرس درس خارج فلسفه، فقه و اصول در حوزه علمیه خراسان، صوت جلسات، اخبار و تصاویر.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314503f'/%3E%3Cpath d='M32 11c8 8 12 15 12 23a12 12 0 0 1-24 0c0-8 4-15 12-23z' fill='%23caa04c'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
 <style>
-/* ================= توکن‌های طراحی ================= */
 :root{
   --bg:#f6f5ef; --bg2:#efece2; --card:#ffffff;
   --ink:#182420; --dim:#5c6f66;
@@ -33,35 +32,32 @@ body.dark{
   --shadow:0 1px 2px rgba(0,0,0,.45),0 22px 48px -18px rgba(0,0,0,.65);
   --pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 2 42 22 22 42 2 22Z' fill='none' stroke='%23e9f2ed' stroke-opacity='.05'/%3E%3C/svg%3E");
 }
-/* ================= پایه ================= */
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.95 Vazirmatn,Tahoma,sans-serif;
-  transition:background .25s,color .25s;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.95 Vazirmatn,Tahoma,sans-serif;transition:background .25s,color .25s;overflow-x:hidden}
 img{max-width:100%}
 a{color:var(--gold);text-decoration:underline;text-decoration-color:rgba(181,138,52,.4);text-underline-offset:3px}
 a:hover{color:var(--gold2)}
 ::selection{background:var(--gold);color:#1a1407}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:8px}
 
-/* ================= ناوبری ================= */
-nav{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:12px;
-  padding:10px clamp(14px,3.5vw,28px);background:rgba(255,255,255,.84);
+nav{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px clamp(12px,3vw,24px);background:rgba(255,255,255,.86);
   -webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);
   border-bottom:1px solid var(--line)}
-body.dark nav{background:rgba(10,18,16,.8)}
+body.dark nav{background:rgba(10,18,16,.82)}
 .brand{font-weight:800;color:var(--green);font-size:15px;white-space:nowrap}
-.menu{display:flex;align-items:center;gap:2px;flex-wrap:wrap;font-size:14px}
-.menu a{color:var(--dim);padding:8px 11px;border-radius:10px;text-decoration:none;transition:.15s}
-.menu a:hover{color:var(--green);background:rgba(20,80,63,.08)}
-body.dark .menu a:hover{background:rgba(255,255,255,.06)}
-#theme{width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);
+.menu{display:flex;align-items:center;gap:4px;font-size:13.5px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.menu::-webkit-scrollbar{display:none}
+.menu a{color:var(--dim);padding:7px 10px;border-radius:10px;text-decoration:none;transition:.15s}
+.menu a:hover,.menu a.active{color:var(--green);background:rgba(20,80,63,.08)}
+body.dark .menu a:hover,body.dark .menu a.active{background:rgba(255,255,255,.07)}
+#theme{flex:0 0 auto;width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);
   background:var(--card);color:var(--ink);border-radius:12px;cursor:pointer;font-size:15px;box-shadow:var(--shadow-sm)}
 #theme:hover{border-color:var(--gold);color:var(--gold)}
 
-/* ================= سربرگ ================= */
 header{position:relative;text-align:center;overflow:hidden;
-  padding:clamp(42px,7vw,72px) 16px clamp(30px,5vw,50px);
+  padding:clamp(40px,6.5vw,68px) 16px clamp(30px,4.5vw,48px);
   background:radial-gradient(560px 240px at 50% -20%,rgba(20,80,63,.16),transparent 70%),
              linear-gradient(180deg,var(--bg2),var(--bg));
   border-bottom:1px solid var(--line)}
@@ -69,53 +65,52 @@ body.dark header{background:radial-gradient(560px 240px at 50% -20%,rgba(124,198
                  linear-gradient(180deg,var(--bg2),var(--bg))}
 header::before{content:"";position:absolute;inset:0;background-image:var(--pattern);pointer-events:none}
 header > *{position:relative;z-index:1}
-.photo{display:block;width:clamp(108px,22vw,136px);height:clamp(108px,22vw,136px);
+.photo{display:block;width:clamp(106px,22vw,132px);height:clamp(106px,22vw,132px);
   margin:0 auto;border-radius:50%;object-fit:cover;object-position:78% 28%;
   border:3px solid var(--gold);background:var(--card);
   box-shadow:0 12px 32px -10px rgba(0,0,0,.38),0 0 0 7px rgba(181,138,52,.12)}
-header h1{margin:18px 0 4px;font-size:clamp(24px,4.6vw,36px);font-weight:800;color:var(--green);line-height:1.4}
-header .sub{color:var(--dim);font-size:clamp(13px,2.1vw,15px);max-width:640px;margin:0 auto}
-.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+header h1{margin:16px 0 4px;font-size:clamp(23px,4.5vw,34px);font-weight:800;color:var(--green);line-height:1.4}
+header .sub{color:var(--dim);font-size:clamp(13px,2vw,15px);max-width:640px;margin:0 auto}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
 .badge{font-size:11.5px;padding:4px 12px;border-radius:999px;color:var(--gold);
   border:1px solid rgba(181,138,52,.42);background:rgba(181,138,52,.08)}
+.top-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
 
-/* ================= بدنه ================= */
 main{max-width:1040px;margin:0 auto;padding:clamp(14px,3.5vw,28px) clamp(14px,3.5vw,28px) 72px}
-section{margin-top:clamp(30px,5vw,54px);scroll-margin-top:86px}
+section{margin-top:clamp(28px,4.5vw,48px);scroll-margin-top:78px}
 section h2{position:relative;margin:0 0 16px;padding-right:16px;
-  font-size:clamp(17px,3vw,21px);font-weight:800;color:var(--green)}
+  font-size:clamp(17px,2.8vw,21px);font-weight:800;color:var(--green)}
 section h2::before{content:"";position:absolute;right:0;top:.28em;bottom:.28em;width:4px;border-radius:4px;
   background:linear-gradient(180deg,var(--gold),var(--green2))}
 p{margin:0 0 12px}
-.muted{color:var(--dim);font-size:14.5px}
+.muted{color:var(--dim);font-size:14px}
 
-/* کارت‌ها و اخبار */
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;
-  box-shadow:var(--shadow-sm);transition:.18s}
-.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:rgba(181,138,52,.45)}
-.card h3{margin:0 0 6px;font-size:15.5px;color:var(--green)}
-.card p{margin:0;color:var(--dim);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 18px;border-radius:12px;
+  font-weight:700;font-size:14px;color:#fff;text-decoration:none;
+  background:linear-gradient(180deg,var(--green2),var(--green));box-shadow:var(--shadow-sm);transition:.15s}
+.btn:hover{filter:brightness(1.07);transform:translateY(-1px);text-decoration:none}
+body.dark .btn{color:#06130f}
+
 .news-box{background:var(--card);border:1px solid var(--line);border-right:4px solid var(--gold);
-  border-radius:14px;padding:14px 16px;margin-bottom:12px;box-shadow:var(--shadow-sm)}
-.news-box .date{display:inline-block;margin-bottom:8px;padding:2px 10px;border-radius:999px;
+  border-radius:14px;padding:14px 16px;margin-bottom:12px;box-shadow:var(--shadow-sm);transition:.18s}
+.news-box:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.news-box .date{display:inline-block;margin-bottom:7px;padding:2px 10px;border-radius:999px;
   font-size:11.5px;color:var(--gold);background:rgba(181,138,52,.1);border:1px solid rgba(181,138,52,.28)}
-.news-box h3{margin:0 0 6px;font-size:15.5px;color:var(--green)}
+.news-box h3{margin:0 0 5px;font-size:15.5px;color:var(--green)}
 .news-box p{margin:0;color:var(--dim);font-size:14px}
 
-ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-ul.list li{display:flex;align-items:flex-start;gap:10px;background:var(--card);
-  border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14.5px;box-shadow:var(--shadow-sm)}
-ul.list li::before{content:"◆";color:var(--gold);font-size:10px;line-height:2.3}
+.slider{position:relative;border-radius:18px;overflow:hidden;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow)}
+.slider-track{position:relative;height:clamp(220px,42vw,340px)}
+.slider img{display:none;width:100%;height:100%;object-fit:cover;object-position:78% 28%}
+.slider img.on{display:block;animation:slideFade .55s ease both}
+@keyframes slideFade{from{opacity:0}to{opacity:1}}
+.slider .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;text-align:center;
+  font-size:13px;color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));text-shadow:0 1px 2px rgba(0,0,0,.5)}
+.dots{display:flex;gap:6px;justify-content:center;padding:10px;background:var(--card)}
+.dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:var(--line);cursor:pointer}
+.dots button.on{background:var(--gold);width:22px;border-radius:99px}
 
-.links,.top-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-.links a,.top-links a{display:inline-flex;align-items:center;justify-content:center;
-  padding:10px 18px;border-radius:12px;font-weight:700;font-size:14px;color:#fff;text-decoration:none;
-  background:linear-gradient(180deg,var(--green2),var(--green));box-shadow:var(--shadow-sm);transition:.15s}
-.links a:hover,.top-links a:hover{filter:brightness(1.07);transform:translateY(-1px);text-decoration:none}
-body.dark .links a,body.dark .top-links a{color:#06130f}
-
-/* آکاردئون کشویی */
 details.acc{background:var(--card);border:1px solid var(--line);border-radius:14px;
   margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow-sm)}
 details.acc > summary{display:flex;align-items:center;justify-content:space-between;gap:10px;
@@ -126,14 +121,13 @@ details.acc[open] > summary{background:rgba(20,80,63,.06);border-bottom:1px soli
 body.dark details.acc[open] > summary{background:rgba(255,255,255,.04)}
 details.acc[open] > summary::after{transform:rotate(180deg)}
 
-/* جست‌وجو و لیست صوت */
 .voice-search{width:100%;margin:4px 0 14px;padding:12px 14px 12px 42px;border-radius:12px;
-  border:1px solid var(--line);background-color:var(--card);color:var(--ink);
-  font-family:inherit;font-size:14px;
+  border:1px solid var(--line);background-color:var(--card);color:var(--ink);font-family:inherit;font-size:14px;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%235c6f66' stroke-width='1.8'%3E%3Ccircle cx='7' cy='7' r='4.5'/%3E%3Cpath d='M10.5 10.5 14 14'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:left 14px center}
 .voice-search:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px var(--ring)}
-.voice-list{display:grid;gap:8px;padding:12px 14px;max-height:420px;overflow:auto}
+
+.voice-list{display:grid;gap:8px;padding:12px 14px;max-height:400px;overflow:auto}
 .voice-item{display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);
   font-size:14px;cursor:pointer;transition:.15s}
@@ -142,26 +136,23 @@ details.acc[open] > summary::after{transform:rotate(180deg)}
 .voice-item.on{border-color:var(--gold);background:var(--card);font-weight:700}
 .voice-item img{width:54px;height:40px;object-fit:cover;border-radius:8px;flex:0 0 auto}
 
-/* پخش‌کننده چسبان */
 .player-bar{position:sticky;bottom:12px;z-index:5;margin-top:16px;padding:12px 14px;
   background:var(--card);border:1px solid rgba(181,138,52,.5);border-radius:16px;box-shadow:var(--shadow)}
 .now{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:14px;font-weight:700;color:var(--green)}
-.now::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);
-  box-shadow:0 0 0 4px rgba(181,138,52,.18)}
+.now::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,52,.18)}
 audio{display:block;width:100%;height:42px;border-radius:10px}
 
-/* اسلایدر عکس */
-.slider{position:relative;margin-top:6px;border-radius:18px;overflow:hidden;
-  background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
-.slider img{display:none;width:100%;height:clamp(220px,42vw,340px);object-fit:cover;object-position:78% 28%}
-.slider img.on{display:block;animation:slideFade .55s ease both,slideZoom 7s ease-out both}
-@keyframes slideFade{from{opacity:0}to{opacity:1}}
-@keyframes slideZoom{from{transform:scale(1.015)}to{transform:scale(1.07)}}
-.slider .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 12px;text-align:center;
-  font-size:13px;color:#fff;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72));
-  text-shadow:0 1px 2px rgba(0,0,0,.5)}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+ul.list li{display:flex;align-items:flex-start;gap:10px;background:var(--card);
+  border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14.5px;box-shadow:var(--shadow-sm)}
+ul.list li::before{content:"◆";color:var(--gold);font-size:10px;line-height:2.3}
 
-footer{position:relative;margin-top:56px;padding:34px 16px;text-align:center;
+.toast{position:fixed;bottom:72px;left:50%;transform:translateX(-50%) translateY(12px);
+  background:var(--green);color:#fff;padding:9px 16px;border-radius:12px;font-size:13px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:90;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+footer{position:relative;margin-top:56px;padding:32px 16px;text-align:center;
   color:rgba(255,255,255,.86);font-size:13px;line-height:2;overflow:hidden;
   background:linear-gradient(180deg,var(--green),#0c3529)}
 body.dark footer{background:linear-gradient(180deg,#0d2c24,#071a15)}
@@ -175,7 +166,7 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
 #top.show{display:grid}
 #top:hover{border-color:var(--gold);color:var(--gold)}
 
-.reveal{opacity:0;transform:translateY(16px)}
+.reveal{opacity:0;transform:translateY(14px)}
 .reveal.in{opacity:1;transform:none;transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
 
 @media (prefers-reduced-motion:reduce){
@@ -184,12 +175,10 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
 }
 @media (max-width:600px){
   body{font-size:15.5px}
-  nav{gap:8px;padding:9px 12px}
-  .brand{font-size:13.5px}
-  .menu{gap:0;font-size:13px}
-  .menu a{padding:7px 8px}
-  #theme{width:36px;height:36px}
+  nav{padding:9px 12px}
+  .brand{font-size:13px}
   main{padding-left:14px;padding-right:14px}
+  .toast{bottom:80px}
 }
 </style>
 </head>
@@ -219,7 +208,7 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
     <span class="badge">پاسخ به شبهات</span>
   </div>
   <div class="top-links">
-    <a href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال ایتا (maaref7)</a>
+    <a class="btn" href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال ایتا (maaref7)</a>
   </div>
 </header>
 
@@ -247,7 +236,7 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
 
   <section id="audio">
     <h2>صوت دروس و جلسات</h2>
-    <p class="muted">دسته‌بندی‌های کشویی — روی هر جلسه بزن تا پخش شود:</p>
+    <p class="muted">روی هر دسته بزن تا باز شود؛ با کادر زیر سریع جست‌وجو کن:</p>
     <input class="voice-search" id="voiceSearch" type="search" placeholder="جست‌وجوی صوت، موضوع یا جلسه…">
     <div id="voiceCategories"></div>
     <div class="player-bar">
@@ -259,8 +248,11 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
   <section id="gallery">
     <h2>تصاویر</h2>
     <div class="slider" id="slider">
-      <img class="on" src="364b7310-0098-11f2-8057-db59a1c3bd34.png" alt="نشست علمی حلقه معرفت">
+      <div class="slider-track" id="sliderTrack">
+        <img class="on" src="364b7310-0098-11f2-8057-db59a1c3bd34.png" alt="نشست علمی حلقه معرفت">
+      </div>
       <div class="cap" id="slideCap">نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی</div>
+      <div class="dots" id="dots"></div>
     </div>
     <details class="acc" style="margin-top:12px">
       <summary>مشاهده همه تصاویر (کشویی)</summary>
@@ -284,8 +276,8 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
   <section id="contact">
     <h2>ارتباط</h2>
     <p class="muted">برای دریافت فایل‌های صوتی و اطلاع از برنامهٔ جلسات:</p>
-    <div class="links">
-      <a href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال ایتا (maaref7)</a>
+    <div class="top-links" style="justify-content:flex-start">
+      <a class="btn" href="https://eitaa.com/maaref7" target="_blank" rel="noopener">کانال ایتا (maaref7)</a>
     </div>
   </section>
 </main>
@@ -295,131 +287,239 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
 </footer>
 
 <button id="top" aria-label="برگشت به بالا">↑</button>
+<div class="toast" id="toast"></div>
 
 <script>
-/* تم */
-const th = document.getElementById('theme');
-th.onclick = () => {
-  document.body.classList.toggle('dark');
-  const dark = document.body.classList.contains('dark');
-  th.textContent = dark ? '☀️' : '🌙';
-  localStorage.setItem('rostami_theme', dark ? 'dark' : 'light');
-};
-if (localStorage.getItem('rostami_theme') === 'dark') {
-  document.body.classList.add('dark');
-  th.textContent = '☀️';
-}
-
-/* دکمه بالا */
-const topBtn = document.getElementById('top');
-addEventListener('scroll', () => topBtn.classList.toggle('show', scrollY > 350));
-topBtn.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
-
-/* داده‌های عکس‌ها */
-const PHOTOS = [
-  { src: "364b7310-0098-11f2-8057-db59a1c3bd34.png", cap: "نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی" }
-];
-
-/* داده‌های صوت‌ها (برای افزودن، آیتم اضافه کن) */
-const VOICES = [
-  { cat: "درس خارج — معرفت‌شناسی", items: [
-    { t: "جلسه اول — مبانی معرفت‌شناسی", d: "۱۴۰۴/۰۹/۱۰", src: "audio-01.mp3" },
-    { t: "جلسه دوم — اقسام معرفت", d: "۱۴۰۴/۰۹/۱۷", src: "audio-02.mp3" }
-  ]},
-  { cat: "سلسله فقر وجودی", items: [
-    { t: "جلسه اول — فقر وجودی در حکمت متعالیه", d: "۱۴۰۴/۰۹/۰۱", src: "audio-03.mp3" },
-    { t: "جلسه دوم — برهان امکان و وجوب", d: "۱۴۰۴/۰۹/۰۸", src: "audio-04.mp3" }
-  ]},
-  { cat: "معاد جسمانی", items: [
-    { t: "جلسه اول — معاد جسمانی و عقلی", d: "۱۴۰۴/۰۸/۲۰", src: "audio-05.mp3" }
-  ]}
-];
-
-/* اسلایدر ۳ ثانیه‌ای */
 (function () {
-  const box = document.getElementById('slider');
-  const cap = document.getElementById('slideCap');
-  let idx = 0;
-  if (!box) return;
-  box.querySelectorAll('img:not(.on)').forEach(i => i.remove());
-  PHOTOS.forEach((p, n) => {
-    if (n === 0) { const first = box.querySelector('img.on'); if (first) first.src = p.src; return; }
-    const im = document.createElement('img'); im.src = p.src; im.alt = p.cap;
-    box.insertBefore(im, cap);
-  });
-  const imgs = [...box.querySelectorAll('img')];
-  if (imgs[0]) imgs[0].classList.add('on');
-  if (imgs.length > 1) {
-    setInterval(() => {
-      imgs[idx].classList.remove('on');
-      idx = (idx + 1) % imgs.length;
-      imgs[idx].classList.add('on');
-      if (cap) cap.textContent = PHOTOS[idx]?.cap || '';
-    }, 3000);
+  'use strict';
+
+  const $ = id => document.getElementById(id);
+
+  /* تم روشن/تاریک */
+  const th = $('theme');
+  th.onclick = () => {
+    document.body.classList.toggle('dark');
+    const dark = document.body.classList.contains('dark');
+    th.textContent = dark ? '☀️' : '🌙';
+    localStorage.setItem('rostami_theme', dark ? 'dark' : 'light');
+  };
+  if (localStorage.getItem('rostami_theme') === 'dark') {
+    document.body.classList.add('dark');
+    th.textContent = '☀️';
   }
-  const all = document.getElementById('allPhotos');
-  if (all) PHOTOS.forEach((p, i) => {
-    const d = document.createElement('div'); d.className = 'voice-item';
-    d.innerHTML = `<span>${p.cap}</span><img src="${p.src}" alt="">`;
-    d.onclick = () => { imgs.forEach(x => x.classList.remove('on')); imgs[i]?.classList.add('on'); if (cap) cap.textContent = p.cap; };
-    all.appendChild(d);
-  });
-})();
 
-/* صوت کشویی + جست‌وجو + پخش‌کننده */
-(function () {
-  const wrap = document.getElementById('voiceCategories');
-  const search = document.getElementById('voiceSearch');
-  const player = document.getElementById('mainAudio');
-  const now = document.getElementById('nowPlaying');
-  if (!wrap) return;
+  /* دکمه بالا */
+  const topBtn = $('top');
+  addEventListener('scroll', () => topBtn.classList.toggle('show', scrollY > 350));
+  topBtn.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
 
-  function render(q) {
-    wrap.innerHTML = '';
-    q = (q || '').trim().toLowerCase();
-    let total = 0;
-    VOICES.forEach(group => {
-      const items = group.items.filter(it =>
-        !q || it.t.toLowerCase().includes(q) || group.cat.toLowerCase().includes(q) || (it.d || '').toLowerCase().includes(q));
-      if (!items.length) return;
-      total += items.length;
-      const det = document.createElement('details');
-      det.className = 'acc';
-      if (q) det.open = true;
-      det.innerHTML = `<summary>${group.cat} (${items.length} صوت)</summary>`;
-      const list = document.createElement('div'); list.className = 'voice-list';
-      items.forEach(it => {
-        const row = document.createElement('div'); row.className = 'voice-item';
-        row.innerHTML = `<span>${it.t}</span><small>${it.d || ''}</small>`;
-        row.onclick = () => {
-          wrap.querySelectorAll('.voice-item.on').forEach(x => x.classList.remove('on'));
-          row.classList.add('on');
-          player.src = it.src;
-          player.play().catch(() => {});
-          now.textContent = group.cat + ' — ' + it.t;
-        };
-        list.appendChild(row);
+  /* پیام کوچک */
+  const toastEl = $('toast');
+  let toastT = 0;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastT);
+    toastT = setTimeout(() => toastEl.classList.remove('show'), 2200);
+  }
+
+  /* ===== داده‌های تصاویر =====
+     برای افزودن عکس جدید: فایل را در گیت‌هاب کنار index.html آپلود کن و یک خط با src و cap اضافه کن */
+  const PHOTOS = [
+    { src: "364b7310-0098-11f2-8057-db59a1c3bd34.png", cap: "نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی" }
+  ];
+
+  /* ===== داده‌های صوت‌ها =====
+     برای افزودن صوت: فایل mp3 را کنار index.html آپلود کن و در items خط اضافه کن */
+  const VOICES = [
+    {
+      cat: "درس خارج — معرفت‌شناسی",
+      items: [
+        { t: "جلسه اول — مبانی معرفت‌شناسی", d: "۱۴۰۴/۰۹/۱۰", src: "audio-01.mp3" },
+        { t: "جلسه دوم — اقسام معرفت", d: "۱۴۰۴/۰۹/۱۷", src: "audio-02.mp3" }
+      ]
+    },
+    {
+      cat: "سلسله فقر وجودی",
+      items: [
+        { t: "جلسه اول — فقر وجودی در حکمت متعالیه", d: "۱۴۰۴/۰۹/۰۱", src: "audio-03.mp3" },
+        { t: "جلسه دوم — برهان امکان و وجوب", d: "۱۴۰۴/۰۹/۰۸", src: "audio-04.mp3" }
+      ]
+    },
+    {
+      cat: "معاد جسمانی",
+      items: [
+        { t: "جلسه اول — معاد جسمانی و عقلی", d: "۱۴۰۴/۰۸/20", src: "audio-05.mp3" }
+      ]
+    }
+  ];
+
+  /* ===== اسلایدر تصاویر (تعویض خودکار هر ۳ ثانیه) ===== */
+  (function slider() {
+    const track = $('sliderTrack');
+    const cap = $('slideCap');
+    const dots = $('dots');
+    if (!track) return;
+
+    track.innerHTML = '';
+    PHOTOS.forEach((p, i) => {
+      const im = document.createElement('img');
+      im.src = p.src;
+      im.alt = p.cap;
+      if (i === 0) im.classList.add('on');
+      track.appendChild(im);
+    });
+
+    const imgs = [...track.querySelectorAll('img')];
+    let idx = 0;
+
+    function show(n) {
+      idx = (n + imgs.length) % imgs.length;
+      imgs.forEach((im, i) => im.classList.toggle('on', i === idx));
+      cap.textContent = PHOTOS[idx] ? PHOTOS[idx].cap : '';
+      [...dots.children].forEach((b, i) => b.classList.toggle('on', i === idx));
+    }
+
+    dots.innerHTML = '';
+    PHOTOS.forEach((_, i) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('aria-label', 'تصویر ' + (i + 1));
+      if (i === 0) b.classList.add('on');
+      b.onclick = () => show(i);
+      dots.appendChild(b);
+    });
+
+    if (imgs.length > 1) setInterval(() => show(idx + 1), 3000);
+    if (PHOTOS[idx]) cap.textContent = PHOTOS[idx].cap;
+
+    const all = $('allPhotos');
+    if (all) {
+      all.innerHTML = '';
+      PHOTOS.forEach((p, i) => {
+        const d = document.createElement('div');
+        d.className = 'voice-item';
+        const sp = document.createElement('span');
+        sp.textContent = p.cap;
+        const im = document.createElement('img');
+        im.src = p.src;
+        im.alt = '';
+        d.appendChild(sp);
+        d.appendChild(im);
+        d.onclick = () => show(i);
+        all.appendChild(d);
       });
-      det.appendChild(list); wrap.appendChild(det);
-    });
-    if (!total) wrap.innerHTML = '<p class="muted">موردی پیدا نشد.</p>';
-  }
-  render('');
-  if (search) search.oninput = e => render(e.target.value);
-})();
+    }
+  })();
+/* ===== بخش صوت: کشویی + جست‌وجو + پخش‌کننده ===== */
+  (function voices() {
+    const wrap = $('voiceCategories');
+    const search = $('voiceSearch');
+    const player = $('mainAudio');
+    const now = $('nowPlaying');
+    if (!wrap || !player) return;
 
-/* ظاهر شدن نرم بخش‌ها */
-(function () {
-  if (!('IntersectionObserver' in window)) return;
-  const els = document.querySelectorAll('main section');
-  els.forEach(el => el.classList.add('reveal'));
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    function render(q) {
+      wrap.innerHTML = '';
+      q = (q || '').trim().toLowerCase();
+      let total = 0;
+
+      VOICES.forEach(group => {
+        const items = group.items.filter(it =>
+          !q ||
+          it.t.toLowerCase().includes(q) ||
+          group.cat.toLowerCase().includes(q) ||
+          (it.d || '').toLowerCase().includes(q)
+        );
+        if (!items.length) return;
+        total += items.length;
+
+        const det = document.createElement('details');
+        det.className = 'acc';
+        if (q) det.open = true;
+
+        const sum = document.createElement('summary');
+        sum.textContent = group.cat + ' (' + items.length + ' صوت)';
+        det.appendChild(sum);
+
+        const list = document.createElement('div');
+        list.className = 'voice-list';
+
+        items.forEach(it => {
+          const row = document.createElement('div');
+          row.className = 'voice-item';
+          const sp = document.createElement('span');
+          sp.textContent = it.t;
+          const sm = document.createElement('small');
+          sm.textContent = it.d || '';
+          row.appendChild(sp);
+          row.appendChild(sm);
+
+          row.onclick = () => {
+            wrap.querySelectorAll('.voice-item.on').forEach(x => x.classList.remove('on'));
+            row.classList.add('on');
+            now.textContent = group.cat + ' — ' + it.t;
+            player.src = it.src;
+            const p = player.play();
+            if (p && p.catch) p.catch(() => {
+              toast('فایل صوتی هنوز آپلود نشده است. برای شنیدن به کانال ایتا مراجعه کنید.');
+            });
+          };
+          list.appendChild(row);
+        });
+
+        det.appendChild(list);
+        wrap.appendChild(det);
+      });
+
+      if (!total) {
+        const p = document.createElement('p');
+        p.className = 'muted';
+        p.textContent = 'موردی پیدا نشد.';
+        wrap.appendChild(p);
+      }
+    }
+
+    player.addEventListener('error', () => {
+      toast('فایل صوتی در مخزن پیدا نشد؛ فایل mp3 را کنار index.html آپلود کنید.');
     });
-  }, { threshold: .08, rootMargin: '0px 0px -40px 0px' });
-  els.forEach(el => io.observe(el));
+
+    render('');
+    if (search) search.oninput = e => render(e.target.value);
+  })();
+
+  /* ===== هایلایت منوی ناوبری با اسکرول ===== */
+  (function scrollSpy() {
+    const links = [...document.querySelectorAll('.menu a')];
+    const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+    if (!secs.length) return;
+    addEventListener('scroll', () => {
+      let cur = secs[0];
+      for (const s of secs) {
+        if (s.getBoundingClientRect().top <= 120) cur = s;
+      }
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id));
+    }, { passive: true });
+  })();
+
+  /* ===== ظاهر شدن نرم بخش‌ها ===== */
+  (function reveal() {
+    if (!('IntersectionObserver' in window)) return;
+    const els = document.querySelectorAll('main section');
+    els.forEach(el => el.classList.add('reveal'));
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: .06, rootMargin: '0px 0px -30px 0px' });
+    els.forEach(el => io.observe(el));
+  })();
+
 })();
 </script>
 </body>
 </html>
+```
