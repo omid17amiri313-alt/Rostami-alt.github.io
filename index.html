@@ -325,35 +325,65 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
 
   /* ===== داده‌های تصاویر =====
      برای افزودن عکس جدید: فایل را در گیت‌هاب کنار index.html آپلود کن و یک خط با src و cap اضافه کن */
-  const PHOTOS = [
-    { src: "364b7310-0098-11f2-8057-db59a1c3bd34.png", cap: "نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی" }
-  ];
+const SVG_ART = (title, sub, c1, c2) =>
+  "data:image/svg+xml;utf8," + encodeURIComponent(
+`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 720'>
+<defs>
+<linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+<stop offset='0' stop-color='${c1}'/><stop offset='1' stop-color='${c2}'/>
+</linearGradient>
+<pattern id='p' width='64' height='64' patternUnits='userSpaceOnUse'>
+<path d='M32 4 60 32 32 60 4 32Z' fill='none' stroke='#ffffff' stroke-opacity='.12' stroke-width='1.5'/>
+<circle cx='32' cy='32' r='6' fill='none' stroke='#d8b36a' stroke-opacity='.4'/>
+</pattern>
+</defs>
+<rect width='1280' height='720' fill='url(#g)'/>
+<rect width='1280' height='720' fill='url(#p)'/>
+<rect x='440' y='130' width='400' height='460' rx='16' fill='#000' fill-opacity='.18'/>
+<path d='M640 200c48 48 72 90 72 138a72 72 0 0 1-144 0c0-48 24-90 72-138z' fill='#d8b36a' fill-opacity='.9'/>
+<rect x='588' y='395' width='104' height='86' rx='10' fill='#faf8f3' fill-opacity='.92'/>
+<rect x='622' y='435' width='36' height='46' rx='6' fill='${c2}'/>
+<text x='640' y='540' text-anchor='middle' font-family='Vazirmatn,Tahoma' font-size='34' font-weight='700' fill='#ffffff'>${title}</text>
+<text x='640' y='584' text-anchor='middle' font-family='Vazirmatn,Tahoma' font-size='20' fill='#f1e6cf'>${sub}</text>
+</svg>`);
+
+const PHOTOS = [
+  { src: "364b7310-0098-11f2-8057-db59a1c3bd34.png", cap: "نشست علمی «حلقه معرفت» — مدرسهٔ پریزاد رضوی" },
+  { src: SVG_ART("مدرسهٔ پریزاد رضوی", "حلقه‌های معرفت و پاسخ به سؤالات", "#0f3d2e", "#082219"), cap: "مدرسهٔ پریزاد رضوی — حرم مطهر رضوی" },
+  { src: SVG_ART("درس خارج فلسفه", "حکمت متعالیه و وجودشناسی", "#1d3557", "#0d1b2a"), cap: "درس خارج فلسفه متعالیه" },
+  { src: SVG_ART("پاسخ به شبهات", "معرفت‌شناسی و شبهات روز", "#4a2c2a", "#241514"), cap: "جلسات پاسخ به شبهات روز" },
+  { src: SVG_ART("خارج اصول فقه", "مباحث الفاظ و دلالت‌ها", "#2f4a3a", "#14231b"), cap: "درس خارج اصول فقه" }
+];
 
   /* ===== داده‌های صوت‌ها =====
      برای افزودن صوت: فایل mp3 را کنار index.html آپلود کن و در items خط اضافه کن */
   const VOICES = [
-    {
-      cat: "درس خارج — معرفت‌شناسی",
-      items: [
-        { t: "جلسه اول — مبانی معرفت‌شناسی", d: "۱۴۰۴/۰۹/۱۰", src: "audio-01.mp3" },
-        { t: "جلسه دوم — اقسام معرفت", d: "۱۴۰۴/۰۹/۱۷", src: "audio-02.mp3" }
-      ]
-    },
-    {
-      cat: "سلسله فقر وجودی",
-      items: [
-        { t: "جلسه اول — فقر وجودی در حکمت متعالیه", d: "۱۴۰۴/۰۹/۰۱", src: "audio-03.mp3" },
-        { t: "جلسه دوم — برهان امکان و وجوب", d: "۱۴۰۴/۰۹/۰۸", src: "audio-04.mp3" }
-      ]
-    },
-    {
-      cat: "معاد جسمانی",
-      items: [
-        { t: "جلسه اول — معاد جسمانی و عقلی", d: "۱۴۰۴/۰۸/20", src: "audio-05.mp3" }
-      ]
-    }
-  ];
-
+  { cat: "مهدویت", items: [
+    { t: "جلسه مهدویت — انتظار و وظایف منتظران", d: "۱۴۰۵/۰۹/۲۷", s: "حقیقت انتظار، آمادگی فردی و اجتماعی و وظایف منتظران در شرایط کنونی.", src: "audio-01.mp3" }
+  ]},
+  { cat: "تفسیر قرآن به قرآن", items: [
+    { t: "تفسیر قرآن به قرآن — مبانی و روش", d: "۱۴۰۵/۰۹/۲۰", s: "بررسی روش تفسیر قرآن به قرآن و جایگاه سنت و عقل در فهم آیات.", src: "audio-02.mp3" },
+    { t: "تفسیر قرآن به قرآن — سورهٔ حمد", d: "۱۴۰۵/۰۹/۱۳", s: "تفسیر آیات سورهٔ حمد با تکیه بر آیات دیگر قرآن.", src: "audio-03.mp3" }
+  ]},
+  { cat: "پاسخ به شبهات", items: [
+    { t: "پاسخ به شبهات — روش‌شناسی پاسخ‌گویی", d: "۱۴۰۵/۰۹/۰۶", s: "اصول پاسخ به شبهات دینی و پرهیز از جدل بی‌حاصل.", src: "audio-04.mp3" },
+    { t: "پاسخ به شبهات — ایمان و عقل", d: "۱۴۰۵/۰۸/۲۹", s: "نسبت ایمان و عقل و پاسخ به شبهات مطرح در فضای فکری امروز.", src: "audio-05.mp3" }
+  ]},
+  { cat: "خارج فلسفه متعالیه", items: [
+    { t: "خارج فلسفه متعالیه — فقر وجودی", d: "۱۴۰۵/۰۸/۲۲", s: "تبیین فقر وجودی ممکنات و نسبت آن با واجب الوجود در حکمت متعالیه.", src: "audio-06.mp3" },
+    { t: "خارج فلسفه متعالیه — معاد جسمانی", d: "۱۴۰۵/۰۸/۱۵", s: "بررسی معاد جسمانی و مبانی عقلی آن.", src: "audio-07.mp3" }
+  ]},
+  { cat: "خارج اصول فقه", items: [
+    { t: "خارج اصول فقه — مباحث الفاظ", d: "۱۴۰۵/۰۸/۰۸", s: "وضع و دلالت و مباحث مقدماتی الفاظ در اصول فقه.", src: "audio-08.mp3" },
+    { t: "خارج اصول فقه — حجیت ظواهر قرآن", d: "۱۴۰۵/۰۸/۰۱", s: "بحث حجیت ظواهر کتاب و نسبت آن با سنت.", src: "audio-09.mp3" }
+  ]},
+  { cat: "ترک گناه و اخلاق", items: [
+    { t: "ترک گناه — مراقبه و محاسبه نفس", d: "۱۴۰۵/۰۷/۲۴", s: "مباحث اخلاقی دربارهٔ مراقبه، محاسبه نفس و راه‌های ترک گناه.", src: "audio-10.mp3" }
+  ]},
+  { cat: "معرفت‌شناسی", items: [
+    { t: "معرفت‌شناسی — معرفت حضوری و حصولی", d: "۱۴۰۵/۰۷/۱۷", s: "تفاوت معرفت حضوری و حصولی و کارکرد هرکدام در معارف دینی.", src: "audio-11.mp3" }
+  ]}
+];
   /* ===== اسلایدر تصاویر (تعویض خودکار هر ۳ ثانیه) ===== */
   (function slider() {
     const track = $('sliderTrack');
@@ -444,33 +474,52 @@ footer a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255
 
         const list = document.createElement('div');
         list.className = 'voice-list';
+  items.forEach(it => {
+    const row = document.createElement('div');
+    row.className = 'voice-item';
 
-        items.forEach(it => {
-          const row = document.createElement('div');
-          row.className = 'voice-item';
-          const sp = document.createElement('span');
-          sp.textContent = it.t;
-          const sm = document.createElement('small');
-          sm.textContent = it.d || '';
-          row.appendChild(sp);
-          row.appendChild(sm);
+    const box = document.createElement('div');
+    box.style.display = 'grid';
+    box.style.gap = '3px';
+    box.style.textAlign = 'right';
+    box.style.minWidth = '0';
 
-          row.onclick = () => {
-            wrap.querySelectorAll('.voice-item.on').forEach(x => x.classList.remove('on'));
-            row.classList.add('on');
-            now.textContent = group.cat + ' — ' + it.t;
-            player.src = it.src;
-            const p = player.play();
-            if (p && p.catch) p.catch(() => {
-              toast('فایل صوتی هنوز آپلود نشده است. برای شنیدن به کانال ایتا مراجعه کنید.');
-            });
-          };
-          list.appendChild(row);
-        });
+    const sp = document.createElement('span');
+    sp.textContent = it.t;
+    box.appendChild(sp);
 
-        det.appendChild(list);
-        wrap.appendChild(det);
+    if (it.s) {
+      const ss = document.createElement('span');
+      ss.textContent = it.s;
+      ss.style.fontSize = '12px';
+      ss.style.color = 'var(--dim)';
+      ss.style.lineHeight = '1.7';
+      ss.style.fontWeight = '400';
+      box.appendChild(ss);
+    }
+
+    const sm = document.createElement('small');
+    sm.textContent = it.d || '';
+    row.appendChild(box);
+    row.appendChild(sm);
+
+    row.onclick = () => {
+      wrap.querySelectorAll('.voice-item.on').forEach(x => x.classList.remove('on'));
+      row.classList.add('on');
+      now.textContent = group.cat + ' — ' + it.t;
+      player.src = it.src;
+      const p = player.play();
+      if (p && p.catch) p.catch(() => {
+        toast('فایل صوتی هنوز آپلود نشده است. برای شنیدن به کانال ایتا مراجعه کنید.');
       });
+    };
+    list.appendChild(row);
+  });
+
+  det.appendChild(list);
+  wrap.appendChild(det);
+});
+      
 
       if (!total) {
         const p = document.createElement('p');
