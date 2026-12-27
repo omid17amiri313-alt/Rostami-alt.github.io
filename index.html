@@ -189,6 +189,59 @@ footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;ba
 @media(max-width:600px){.brand{display:none}.nav-in{padding:0 12px}main{padding:0 12px}.slider-track{aspect-ratio:4/3}}.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .reveal.ready{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+  /* ===== اخبار جدید ===== */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.news-card{
+  position:relative;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--r);padding:18px 20px 14px;box-shadow:var(--shadow);
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .25s;
+  overflow:hidden;will-change:transform;
+}
+.news-card::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 100% 0%,rgba(184,137,54,.10),transparent 55%);
+  opacity:0;transition:opacity .35s;pointer-events:none;
+}
+.news-card:hover::before{opacity:1}
+.news-card:hover{
+  border-color:rgba(184,137,54,.55);
+  box-shadow:0 22px 46px -18px rgba(184,137,54,.35),var(--shadow);
+}
+.news-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.news-date{
+  font-size:11.5px;color:var(--gold);background:rgba(184,137,54,.1);
+  border:1px solid rgba(184,137,54,.28);padding:3px 10px;border-radius:99px;
+  font-variant-numeric:tabular-nums;
+}
+.news-badge{
+  font-size:11px;font-weight:700;color:var(--green);
+  background:color-mix(in srgb,var(--green) 12%,transparent);
+  border:1px solid color-mix(in srgb,var(--green) 35%,transparent);
+  padding:3px 9px;border-radius:99px;
+}
+.news-badge.new{
+  color:#fff;background:linear-gradient(90deg,var(--gold),#e0b95a);
+  border-color:transparent;box-shadow:0 4px 10px -4px rgba(184,137,54,.7);
+}
+.news-title{margin:0 0 6px;font-size:15.5px;color:var(--green);line-height:1.55}
+.news-sum{margin:0;font-size:13.5px;color:var(--dim);line-height:1.85}
+.news-more{
+  display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease);
+  opacity:0;transition:grid-template-rows .45s var(--ease),opacity .3s;
+}
+.news-more>p{overflow:hidden;margin:8px 0 0;font-size:13px;color:var(--dim);line-height:1.85}
+.news-card.open .news-more{grid-template-rows:1fr;opacity:1}
+.news-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.news-toggle,.news-share{
+  font-size:12px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);
+  color:var(--dim);transition:.2s;background:transparent;
+}
+.news-toggle:hover,.news-share:hover{border-color:var(--gold);color:var(--ink)}
+.news-toggle[aria-expanded="true"]{color:var(--gold);border-color:var(--gold)}
+@media (prefers-reduced-motion:reduce){
+  .news-card{transition:none}
+  .news-more{transition:none}
+  }
 </style>
 </head>
 <body>
@@ -233,11 +286,43 @@ footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;ba
   </section>
 
   <section id="news">
-    <h2>اخبار و اطلاعیه‌ها</h2>
-    <div class="news-box"><div class="date">۱۴۰۴/۰۹/۲۶</div><h3>برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی</h3><p>نشست هفتگی با موضوع معرفت‌شناسی و پاسخ به شبهات روز برگزار شد.</p></div>
-    <div class="news-box"><div class="date">۱۴۰۴/۰۹/۲۰</div><h3>انتشار فایل صوتی جلسه جدید</h3><p>فایل صوتی جلسه سوم از سلسله مباحث فقر وجودی در کانال ایتا منتشر شد.</p></div>
-  </section>
+  <h2>اخبار و اطلاعیه‌ها</h2>
+  <div class="news-grid">
 
+    <article class="news-card" data-tags="نشست علمی,حلقه معرفت">
+      <div class="news-head">
+        <span class="news-badge new">جدید</span>
+        <time class="news-date" datetime="2025-12-17">۱۴۰۴/۰۹/۲۶</time>
+      </div>
+      <h3 class="news-title">برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی</h3>
+      <p class="news-sum">نشست هفتگی با موضوع معرفت‌شناسی و پاسخ به شبهات روز برگزار شد.</p>
+      <div class="news-more">
+        <p>در این نشست که با حضور جمعی از طلاب و دانشجویان برگزار شد، به پرسش‌های حاضران دربارهٔ نسبت عقل و نقل، جایگاه حکمت متعالیه و شبهات روز پاسخ داده شد. جلسه بعدی نیز هفتهٔ آینده در همان مکان برگزار می‌شود.</p>
+      </div>
+      <div class="news-foot">
+        <button class="news-toggle" type="button" aria-expanded="false">ادامه مطلب</button>
+        <button class="news-share" type="button" aria-label="اشتراک‌گذاری خبر">اشتراک‌گذاری</button>
+      </div>
+    </article>
+
+    <article class="news-card" data-tags="صوت,فقر وجودی">
+      <div class="news-head">
+        <span class="news-badge">اطلاعیه</span>
+        <time class="news-date" datetime="2025-12-11">۱۴۰۴/۰۹/۲۰</time>
+      </div>
+      <h3 class="news-title">انتشار فایل صوتی جلسه جدید</h3>
+      <p class="news-sum">فایل صوتی جلسه سوم از سلسله مباحث فقر وجودی در کانال ایتا منتشر شد.</p>
+      <div class="news-more">
+        <p>این جلسه به تبیین فقر وجودی ممکنات و نسبت آن با واجب الوجود اختصاص داشت. علاقه‌مندان می‌توانند فایل کامل را از بخش صوت‌های همین سایت یا از کانال رسمی ایتا دریافت کنند.</p>
+      </div>
+      <div class="news-foot">
+        <button class="news-toggle" type="button" aria-expanded="false">ادامه مطلب</button>
+        <button class="news-share" type="button" aria-label="اشتراک‌گذاری خبر">اشتراک‌گذاری</button>
+      </div>
+    </article>
+
+  </div>
+  </section>
   <section id="audio">
     <h2>آرشیو کشویی دروس و صوت</h2>
     <div class="search">
@@ -479,7 +564,6 @@ audio.onplay = () => playBtn.textContent = '⏸';
 audio.onpause = () => playBtn.textContent = '▶';
 audio.onended = () => { playBtn.textContent = '▶'; playIdx((current + 1) % flat.length); };
 audio.onerror = () => toast('فایل صوتی یافت نشد یا آپلود نشده است.');
-
 $('speeds').onclick = e => {
   const b = e.target.closest('.sp'); if (!b) return;
   audio.playbackRate = +b.dataset.s;
@@ -570,7 +654,57 @@ addEventListener('scroll', () => {
 } else {
   document.querySelectorAll('section, .news-box').forEach(el => el.classList.add('ready'));
 }
+// ===== اخبار: ادامه مطلب + اشتراک‌گذاری =====
+document.querySelectorAll('.news-card').forEach(card => {
+  const toggle = card.querySelector('.news-toggle');
+  const share = card.querySelector('.news-share');
 
+  if (toggle) {
+    toggle.addEventListener('click', () => {
+      const open = card.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? 'بستن' : 'ادامه مطلب';
+    });
+  }
+
+  if (share) {
+    share.addEventListener('click', async () => {
+      const title = card.querySelector('.news-title')?.textContent?.trim() || 'خبر';
+      const url = location.href.split('#')[0] + '#news';
+      const shareData = {
+        title: 'آیت‌الله علی رستمی — ' + title,
+        text: title,
+        url
+      };
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+        } else if (navigator.clipboard) {
+          await navigator.clipboard.writeText(title + '\n' + url);
+          toast('لینک خبر کپی شد');
+        } else {
+          toast('اشتراک‌گذاری پشتیبانی نمی‌شود');
+        }
+      } catch (err) {
+        // کاربر لغو کرد یا خطا — پیام نده
+      }
+    });
+  }
+});
+
+// تیلت ملایم با موس فقط در دسکتاپ
+if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
+  document.querySelectorAll('.news-card').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      const r = card.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5;
+      const y = (e.clientY - r.top) / r.height - 0.5;
+      card.style.transform =
+        'perspective(900px) rotateY(' + (x * 4) + 'deg) rotateX(' + (-y * 4) + 'deg) translateZ(4px)';
+    });
+    card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+  });
+}
 renderVoices('');
 })();
 </script>
