@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>اخبار و اطلاعیه‌ها — آیت‌الله علی رستمی</title>
+<meta name="description" content="آخرین اخبار، اطلاعیه‌ها و گزارش‌های پایگاه اطلاع‌رسانی آیت‌الله علی رستمی (مدرس خراسانی).">
+<link rel="canonical" href="https://omid17amiri313-alt.github.io/Rostami-alt.github.io/news.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="اخبار و اطلاعیه‌ها — آیت‌الله علی رستمی">
+<meta property="og:description" content="آخرین رویدادها، جلسات و اطلاعیه‌های پایگاه اطلاع‌رسانی آیت‌الله علی رستمی">
+<meta property="og:url" content="https://omid17amiri313-alt.github.io/Rostami-alt.github.io/news.html">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:image" content="https://omid17amiri313-alt.github.io/Rostami-alt.github.io/364b7310-0098-11f2-8057-db59a1c3bd34.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3d2e'/%3E%3Cpath d='M32 11c8 8 12 15 12 23a12 12 0 0 1-24 0c0-8 4-15 12-23z' fill='%23b88a44'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+  {"@type":"ItemList","name":"اخبار و اطلاعیه‌ها — آیت‌الله علی رستمی","itemListElement":[
+    {"@type":"ListItem","position":1,"url":"https://omid17amiri313-alt.github.io/Rostami-alt.github.io/news.html#news-1","item":{"@type":"NewsArticle","headline":"برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی","datePublished":"2025-12-17","inLanguage":"fa-IR","articleSection":"نشست علمی"}},
+    {"@type":"ListItem","position":2,"url":"https://omid17amiri313-alt.github.io/Rostami-alt.github.io/news.html#news-2","item":{"@type":"NewsArticle","headline":"انتشار فایل صوتی جلسه جدید","datePublished":"2025-12-11","inLanguage":"fa-IR","articleSection":"اطلاعیه"}},
+    {"@type":"ListItem","position":3,"url":"https://omid17amiri313-alt.github.io/Rostami-alt.github.io/news.html#news-3","item":{"@type":"NewsArticle","headline":"آغاز درس خارج اصول فقه — دورهٔ جدید","datePublished":"2025-11-28","inLanguage":"fa-IR","articleSection":"درس خارج"}}
+  ]},
+  {"@type":"WebSite","url":"https://omid17amiri313-alt.github.io/Rostami-alt.github.io/","name":"پایگاه اطلاع‌رسانی آیت‌الله علی رستمی","inLanguage":"fa-IR"}
+]}
+</script>
+<style>
+:root{
+  --bg:#f8f6f0;--card:#ffffff;--card2:#f1eee5;--ink:#17231e;--dim:#5a6c63;
+  --line:rgba(15,61,46,.12);--green:#14503f;--green2:#1d6b54;--gold:#b88936;--gold2:#caa04c;
+  --ring:rgba(184,137,54,.32);--shadow:0 1px 2px rgba(12,24,18,.05),0 14px 34px -16px rgba(12,24,18,.22);
+  --ease:cubic-bezier(.2,.75,.2,1);--r:14px;
+}
+body.dark{
+  --bg:#0b120f;--card:#111c17;--card2:#17251f;--ink:#eef4f0;--dim:#9bb2a6;
+  --line:rgba(255,255,255,.09);--green:#7cc6a8;--green2:#93d6bb;--gold:#e0b95a;--gold2:#eccb77;
+  --shadow:0 1px 2px rgba(0,0,0,.45),0 20px 46px -18px rgba(0,0,0,.65);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.85 Vazirmatn,Tahoma,sans-serif;overflow-x:clip;transition:background .25s var(--ease),color .25s var(--ease)}
+a{color:var(--gold);text-decoration:none;transition:color .2s}
+a:hover{color:var(--gold2)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(900px 420px at 85% -10%,rgba(184,137,54,.14),transparent 70%),
+             radial-gradient(760px 380px at 10% 18%,rgba(20,80,63,.10),transparent 70%),
+             radial-gradient(900px 460px at 50% 110%,rgba(20,80,63,.07),transparent 70%)}
+body.dark::before{background:radial-gradient(900px 420px at 85% -10%,rgba(224,185,90,.13),transparent 70%),
+             radial-gradient(760px 380px at 10% 18%,rgba(124,198,168,.10),transparent 70%),
+             radial-gradient(900px 460px at 50% 110%,rgba(124,198,168,.06),transparent 70%)}
+
+/* Nav (same as index) */
+nav{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line);opacity:.96;backdrop-filter:blur(12px)}
+.nav-in{max-width:1060px;margin:0 auto;padding:0 16px;height:56px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{font-weight:800;font-size:14px;color:var(--green);white-space:nowrap}
+.menu{display:flex;gap:2px;font-size:13px;color:var(--dim);overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.menu::-webkit-scrollbar{display:none}
+.menu a{padding:7px 9px;border-radius:8px;transition:.2s}
+.menu a:hover,.menu a.on{background:var(--card2);color:var(--ink)}
+#theme{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;flex:0 0 auto;transition:.2s}
+#theme:hover{border-color:var(--gold);color:var(--gold)}
+
+/* Hero */
+.news-hero{padding:44px 16px 26px;text-align:center;border-bottom:1px solid var(--line);
+  background:radial-gradient(620px 260px at 50% 0,rgba(184,137,54,.15),transparent 70%)}
+.news-hero h1{margin:0 0 10px;font-size:clamp(24px,4.5vw,36px);font-weight:800;color:var(--green);line-height:1.3}
+.news-hero .lead{max-width:620px;margin:0 auto;color:var(--dim);font-size:14px}
+.news-hero .back-link{display:inline-block;margin-top:14px;font-size:12.5px;color:var(--dim);border:1px solid var(--line);padding:6px 14px;border-radius:99px;transition:.2s}
+.news-hero .back-link:hover{border-color:var(--gold);color:var(--ink)}
+
+/* Articles list */
+.articles{max-width:800px;margin:0 auto;padding:32px 16px 48px}
+.article-full{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+  padding:24px 26px;margin-bottom:20px;box-shadow:var(--shadow);
+  transition:border-color .25s,box-shadow .25s,transform .35s var(--ease);
+  scroll-margin-top:80px;
+}
+.article-full:hover{border-color:rgba(184,137,54,.55);box-shadow:0 20px 46px -18px rgba(184,137,54,.35),var(--shadow)}
+.article-full:target{border-color:var(--gold);box-shadow:0 0 0 3px var(--ring),0 20px 46px -18px rgba(184,137,54,.4)}
+.article-meta{display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.article-cat{font-size:11.5px;font-weight:700;padding:3px 11px;border-radius:99px;
+  background:rgba(184,137,54,.12);color:var(--gold);border:1px solid rgba(184,137,54,.3)}
+.article-meta time{font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.article-title{margin:0 0 16px;font-size:clamp(19px,2.8vw,25px);font-weight:800;color:var(--green);line-height:1.5}
+.article-body{color:var(--dim);line-height:2;font-size:14.5px}
+.article-body p{margin:0 0 14px}
+.article-body p:last-child{margin-bottom:0}
+.article-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;padding-top:16px;border-top:1px dashed var(--line);flex-wrap:wrap}
+.article-share{font-size:12px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);color:var(--dim);transition:.2s}
+.article-share:hover{border-color:var(--gold);color:var(--ink)}
+.article-prev,.article-next{font-size:12.5px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);color:var(--dim);transition:.2s}
+.article-prev:hover,.article-next:hover{border-color:var(--gold);color:var(--ink)}
+
+/* Back bottom */
+.back-wrap{text-align:center;margin-top:36px}
+.back-btn{display:inline-flex;padding:11px 22px;border-radius:11px;background:linear-gradient(180deg,var(--green2),var(--green));color:#fff;font-size:13.5px;font-weight:700;box-shadow:0 6px 18px -8px rgba(15,61,46,.6);transition:transform .2s,filter .2s}
+body.dark .back-btn{color:#06130f}
+.back-btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+
+/* Footer */
+footer{padding:24px 16px;border-top:1px solid var(--line);background:var(--card);font-size:12.5px;color:var(--dim);text-align:center;position:relative;overflow:hidden}
+footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;background:radial-gradient(closest-side,rgba(184,137,54,.2),transparent 70%);pointer-events:none}
+
+/* Top button */
+#top{position:fixed;left:14px;bottom:14px;z-index:80;width:38px;height:38px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s}
+#top.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{position:fixed;bottom:88px;left:50%;transform:translate(-50%,10px);background:var(--ink);color:var(--bg);padding:8px 15px;border-radius:10px;font-size:12.5px;opacity:0;pointer-events:none;transition:.25s;z-index:110;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media(max-width:600px){
+  .brand{display:none}.nav-in{padding:0 12px}
+  .articles{padding:24px 12px 40px}
+  .article-full{padding:18px 16px}
+  .article-title{font-size:17px}
+  .article-body{font-size:13.5px}
+  .article-footer{flex-direction:column;align-items:stretch}
+  .article-footer a,.article-footer button{text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="index.html">آیت‌الله علی رستمی</a>
+    <div class="menu" id="menu">
+      <a href="index.html#about">معرفی</a>
+      <a href="news.html" class="on">اخبار</a>
+      <a href="index.html#audio">صوت</a>
+      <a href="index.html#gallery">تصاویر</a>
+      <a href="index.html#topics">محورها</a>
+      <a href="index.html#contact">ارتباط</a>
+    </div>
+    <button id="theme" aria-label="تغییر تم">🌙</button>
+  </div>
+</nav>
+
+<header class="news-hero">
+  <h1>اخبار و اطلاعیه‌ها</h1>
+  <p class="lead">آخرین رویدادها، جلسات و اطلاعیه‌های پایگاه اطلاع‌رسانی آیت‌الله علی رستمی (مدرس خراسانی)</p>
+  <a class="back-link" href="index.html">← بازگشت به صفحه اصلی</a>
+</header>
+
+<main class="articles">
+
+  <article class="article-full" id="news-1">
+    <div class="article-meta">
+      <span class="article-cat">نشست علمی</span>
+      <time datetime="2025-12-17">۱۴۰۴/۰۹/۲۶</time>
+    </div>
+    <h2 class="article-title">برگزاری نشست «حلقه معرفت» در مدرسه پریزاد رضوی</h2>
+    <div class="article-body">
+      <p>در این نشست که با حضور جمعی از طلاب، دانشجویان و علاقه‌مندان به معارف عقلی و نقلی برگزار شد، آیت‌الله علی رستمی (مدرس خراسانی) به تبیین نسبت عقل و دین و جایگاه حکمت متعالیه در پاسخ به پرسش‌های امروز پرداختند.</p>
+      <p>ایشان در بخش نخست نشست، مبانی معرفت‌شناسی اسلامی را تبیین کرده و تفاوت معرفت حضوری و حصولی را با تکیه بر آثار ملاصدرا و علامه طباطبایی تشریح کردند.</p>
+      <p>در بخش دوم، پرسش‌های حاضران دربارهٔ شبهات پرتکرار در فضای مجازی پاسخ داده شد. جلسه بعدی این سلسله، هفتهٔ آینده و در همان مکان (مدرسهٔ پریزاد رضوی) برگزار خواهد شد.</p>
+    </div>
+    <div class="article-footer">
+      <button class="article-share" type="button">اشتراک‌گذاری</button>
+      <a class="article-next" href="#news-2">خبر بعدی ←</a>
+    </div>
+  </article>
+
+  <article class="article-full" id="news-2">
+    <div class="article-meta">
+      <span class="article-cat">اطلاعیه</span>
+      <time datetime="2025-12-11">۱۴۰۴/۰۹/۲۰</time>
+    </div>
+    <h2 class="article-title">انتشار فایل صوتی جلسهٔ جدید</h2>
+    <div class="article-body">
+      <p>سومین جلسه از سلسله مباحث «فقر وجودی» با تدریس آیت‌الله علی رستمی در مدرسهٔ پریزاد رضوی برگزار شد و فایل صوتی آن به‌تازگی منتشر شده است.</p>
+      <p>در این جلسه، ایشان به تبیین نسبت فقر وجودی ممکنات با وجوب ذاتی واجب الوجود پرداختند و نشان دادند که این بحث، کلید فهم بسیاری از مباحث حکمت متعالیه است.</p>
+      <p>علاقه‌مندان می‌توانند فایل کامل این جلسه را از بخش «صوت» در همین سایت یا از کانال رسمی ایتا (maaref7) دریافت کنند.</p>
+    </div>
+    <div class="article-footer">
+      <button class="article-share" type="button">اشتراک‌گذاری</button>
+      <a class="article-next" href="#news-3">خبر بعدی ←</a>
+    </div>
+  </article>
+
+  <article class="article-full" id="news-3">
+    <div class="article-meta">
+      <span class="article-cat">درس خارج</span>
+      <time datetime="2025-11-28">۱۴۰۴/۰۹/۰۷</time>
+    </div>
+    <h2 class="article-title">آغاز درس خارج اصول فقه — دورهٔ جدید</h2>
+    <div class="article-body">
+      <p>به مناسبت آغاز سال تحصیلی جدید حوزه، درس خارج اصول فقه با محوریت مباحث الفاظ، در مدرسهٔ پریزاد رضوی آغاز شد.</p>
+      <p>در نخستین جلسه، آیت‌الله رستمی به تبیین جایگاه اصول فقه در استنباط احکام پرداخته و مباحث مقدماتی وضع و دلالت را مطرح کردند.</p>
+      <p>جلسات به صورت هفتگی برگزار می‌شود و فایل صوتی هر جلسه، در روزهای پس از برگزاری، در کانال رسمی ایتا منتشر خواهد شد.</p>
+    </div>
+    <div class="article-footer">
+      <button class="article-share" type="button">اشتراک‌گذاری</button>
+      <a class="article-prev" href="#news-2">→ خبر قبلی</a>
+    </div>
+  </article>
+
+  <div class="back-wrap">
+    <a class="back-btn" href="index.html">← بازگشت به صفحه اصلی</a>
+  </div>
+
+</main>
+
+<footer>پایگاه اطلاع‌رسانی آیت‌الله علی رستمی (مدرس خراسانی)</footer>
+<button id="top" aria-label="بالا">↑</button>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+'use strict';
+const $ = id => document.getElementById(id);
+const th = $('theme');
+function setTheme(dark){
+  document.body.classList.toggle('dark', dark);
+  th.textContent = dark ? '☀️' : '🌙';
+  localStorage.setItem('rostami_theme', dark ? 'dark' : 'light');
+}
+th.onclick = () => setTheme(!document.body.classList.contains('dark'));
+setTheme(localStorage.getItem('rostami_theme') === 'dark');
+
+const topBtn = $('top');
+addEventListener('scroll', () => {
+  topBtn.classList.toggle('show', document.documentElement.scrollTop > 360);
+}, { passive: true });
+topBtn.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+
+const toastEl = $('toast'); let toastT;
+function toast(m){ toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(()=>toastEl.classList.remove('show'), 2200); }
+
+// Share buttons
+document.querySelectorAll('.article-share').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const article = btn.closest('.article-full');
+    const title = article?.querySelector('.article-title')?.textContent?.trim() || 'خبر';
+    const url = location.origin + location.pathname + '#' + (article?.id || '');
+    try {
+      if (navigator.share) await navigator.share({ title, url });
+      else if (navigator.clipboard) { await navigator.clipboard.writeText(title + '\n' + url); toast('لینک خبر کپی شد'); }
+      else toast('اشتراک‌گذاری پشتیبانی نمی‌شود');
+    } catch (e) {}
+  });
+});
+})();
+</script>
+</body>
+</html>
