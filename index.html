@@ -800,6 +800,41 @@ renderVoices('');const PODCASTS = [
   function play(i){
     if (i < 0 || i >= PODCASTS.length) return;
     cur = i;
+    async function loadContent(){
+  try {
+    const res = await fetch('content.json?v=' + Date.now(), { cache: 'no-store' });
+    if (!res.ok) throw new Error('fetch failed');
+    const data = await res.json();
+    window.__content = data;
+    // جایگزینی داده‌های داخلی با JSON
+    if (data.photos && data.photos.length) PHOTOS.length = 0, data.photos.forEach(p => PHOTOS.push(p));
+    if (data.podcasts && data.podcasts.length) PODCASTS.length = 0, data.podcasts.forEach(p => PODCASTS.push(p));
+    if (data.news) renderNews(data.news);
+    if (data.site){
+      document.title = data.site.title + ' — مدرس خراسانی';
+    }
+    return true;
+  } catch (e) {
+    console.warn('content.json بارگذاری نشد؛ از دادهٔ داخلی استفاده می‌شود.');
+    return false;
+  }
+}
+
+function renderNews(list){
+  const acc = document.getElementById('newsAcc');
+  if (!acc) return;
+  const panel = acc.querySelector('.acc-inner');
+  if (!panel) return;
+  panel.innerHTML = '';
+  list.forEach(n => {
+    const box = document.createElement('div');
+    box.className = 'news-box';
+    box.innerHTML = '<div class="date">' + n.date + '</div><h3>' + n.title + '</h3><p>' + n.text + '</p>';
+    panel.appendChild(box);
+  });
+  const cnt = acc.querySelector('.cnt');
+  if (cnt) cnt.textContent = '(' + list.length + ' مورد)';
+}
     const p = PODCASTS[i];
     pTitle.textContent = p.title;
     pNow.textContent = p.cat + ' • ' + p.date;
@@ -822,6 +857,12 @@ renderVoices('');const PODCASTS = [
   pAudio.onerror = () => toast('فایل صوتی یافت نشد یا آپلود نشده است.');
 
   render();
+})();
+  (async function init(){
+  await loadContent();
+  renderPodcasts();
+  if (typeof renderPhotos === 'function') renderPhotos();
+  else if (typeof show === 'function') show(0);
 })();
 })();
 </script>
