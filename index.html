@@ -16,6 +16,9 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <style>
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.ready{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
   .aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
 .aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.7}
 .aurora .a1{width:500px;height:500px;background:radial-gradient(circle,rgba(184,137,54,.5),transparent 70%);top:-150px;right:-100px;animation:d1 22s ease-in-out infinite}
@@ -183,7 +186,9 @@ footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;ba
 #top.show{opacity:1;pointer-events:auto}
 .toast{position:fixed;bottom:88px;left:50%;transform:translate(-50%,10px);background:var(--ink);color:var(--bg);padding:8px 15px;border-radius:10px;font-size:12.5px;opacity:0;pointer-events:none;transition:.25s;z-index:110;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:600px){.brand{display:none}.nav-in{padding:0 12px}main{padding:0 12px}.slider-track{aspect-ratio:4/3}}
+@media(max-width:600px){.brand{display:none}.nav-in{padding:0 12px}main{padding:0 12px}.slider-track{aspect-ratio:4/3}}.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.ready{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -554,7 +559,17 @@ addEventListener('scroll', () => {
   let cur = secs[0];
   for (const s of secs) if (s.getBoundingClientRect().top <= 100) cur = s;
   links.forEach(a => a.classList.toggle('on', cur && a.getAttribute('href') === '#' + cur.id));
-}, { passive: true });
+}, { passive: true });if ('IntersectionObserver' in window) {
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('ready'); obs.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('section, .news-box').forEach(el => {
+    el.classList.add('reveal');
+    obs.observe(el);
+  });
+} else {
+  document.querySelectorAll('section, .news-box').forEach(el => el.classList.add('ready'));
+}
 
 renderVoices('');
 })();
