@@ -242,6 +242,23 @@ footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;ba
   .news-card{transition:none}
   .news-more{transition:none}
   }
+  #audio{display:none!important}
+.podcast-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(215px,1fr))}
+.podcast-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .2s}
+.podcast-card:hover{transform:translateY(-3px);border-color:rgba(184,137,54,.5);box-shadow:0 18px 40px -18px rgba(10,30,22,.45)}
+.podcast-card.playing{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 18px 40px -18px rgba(184,137,54,.45)}
+.podcast-cover{position:relative;aspect-ratio:16/10;background:var(--card2);overflow:hidden}
+.podcast-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.podcast-card:hover .podcast-cover img{transform:scale(1.06)}
+.podcast-play{position:absolute;bottom:10px;left:10px;width:38px;height:38px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:14px;box-shadow:0 6px 18px rgba(0,0,0,.45);transition:transform .2s}
+body.dark .podcast-play{color:#06130f}
+.podcast-play:hover{transform:scale(1.08)}
+.podcast-body{padding:12px 14px 15px}
+.podcast-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:5px}
+.podcast-date{font-size:11px;color:var(--gold)}
+.podcast-cat{font-size:10.5px;color:var(--dim);background:var(--card2);padding:2px 8px;border-radius:99px}
+.podcast-body h3{margin:0 0 4px;font-size:14px;color:var(--green);line-height:1.6}
+.podcast-body p{margin:0;font-size:12.5px;color:var(--dim);line-height:1.7}
 </style>
 </head>
 <body>
@@ -253,6 +270,7 @@ footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;ba
       <a href="#about" class="on">معرفی</a>
    <a href="news.html">اخبار</a>
       <a href="#audio">صوت</a>
+      <a href="#podcasts">پادکست‌ها</a>
       <a href="#gallery">تصاویر</a>
       <a href="#topics">محورها</a>
       <a href="#contact">ارتباط</a>
@@ -321,6 +339,24 @@ footer::before{content:"";position:absolute;inset:-40% -10% auto;height:180px;ba
       </div>
     </article>
 
+  </div>
+  </section>
+  <section id="podcasts">
+  <h2>پادکست‌های شنیدنی</h2>
+  <div class="podcast-grid" id="podcastGrid"></div>
+  <div class="player-bar" id="podcastPlayer">
+    <div class="player-top">
+      <div style="min-width:0">
+        <div class="now" id="podNow">آمادهٔ پخش</div>
+        <div class="title" id="podTitle">یک پادکست را انتخاب کنید</div>
+      </div>
+      <div class="ctrl">
+        <button class="c-btn" id="podPrevBtn" title="قبلی">⏭</button>
+        <button class="c-main" id="podPlayBtn" title="پخش/توقف">▶</button>
+        <button class="c-btn" id="podNextBtn" title="بعدی">⏮</button>
+      </div>
+    </div>
+    <audio id="podAudio" controls preload="none"></audio>
   </div>
   </section>
   <section id="audio">
@@ -706,7 +742,87 @@ if (matchMedia('(hover:hover) and (pointer:fine)').matches) {
     card.addEventListener('pointerleave', () => { card.style.transform = ''; });
   });
 }
-renderVoices('');
+renderVoices('');const PODCASTS = [
+  { title: "جلسه مهدویت — انتظار و وظایف منتظران", cat: "مهدویت", date: "۱۴۰۵/۰۹/۲۷", desc: "حقیقت انتظار، آمادگی فردی و اجتماعی و وظایف منتظران در شرایط کنونی.", src: "audio-01.mp3", cover: "file_00000000769881f5b7debbfdc705cb16.png" },
+  { title: "تفسیر قرآن به قرآن — مبانی و روش", cat: "تفسیر قرآن", date: "۱۴۰۵/۰۹/۲۰", desc: "بررسی روش تفسیر قرآن به قرآن و جایگاه سنت و عقل در فهم آیات.", src: "audio-02.mp3", cover: "88dd9cf0-f334-11f1-9d3a-bf5573a701ec.png" },
+  { title: "تفسیر قرآن به قرآن — سورهٔ حمد", cat: "تفسیر قرآن", date: "۱۴۰۵/۰۹/۱۳", desc: "تفسیر آیات سورهٔ حمد با تکیه بر آیات دیگر قرآن.", src: "audio-03.mp3", cover: "c49a4c60-ee8a-11f1-b227-eb494b6e93de.png" },
+  { title: "پاسخ به شبهات — روش‌شناسی پاسخ‌گویی", cat: "پاسخ به شبهات", date: "۱۴۰۵/۰۹/۰۶", desc: "اصول پاسخ به شبهات دینی و پرهیز از جدل بی‌حاصل.", src: "audio-04.mp3", cover: "file_00000000e13c822f8cb37b4db774f7ed.png" },
+  { title: "پاسخ به شبهات — ایمان و عقل", cat: "پاسخ به شبهات", date: "۱۴۰۵/۰۸/۲۹", desc: "نسبت ایمان و عقل و پاسخ به شبهات مطرح در فضای فکری امروز.", src: "audio-05.mp3", cover: "file_00000000cb948210ad4a1ad6aeaac349.png" },
+  { title: "خارج فلسفه متعالیه — فقر وجودی", cat: "فلسفه متعالیه", date: "۱۴۰۵/۰۸/۲۲", desc: "تبیین فقر وجودی ممکنات و نسبت آن با واجب الوجود در حکمت متعالیه.", src: "audio-06.mp3", cover: "file_0000000091449210a55f3d6e8fdc9112.png" },
+  { title: "خارج فلسفه متعالیه — معاد جسمانی", cat: "فلسفه متعالیه", date: "۱۴۰۵/۰۸/۱۵", desc: "بررسی معاد جسمانی و مبانی عقلی آن.", src: "audio-07.mp3", cover: "file_0000000083888210862579846728e492.png" },
+  { title: "خارج اصول فقه — مباحث الفاظ", cat: "اصول فقه", date: "۱۴۰۵/۰۸/۰۸", desc: "وضع و دلالت و مباحث مقدماتی الفاظ در اصول فقه.", src: "audio-08.mp3", cover: "364b7310-0098-11f2-8057-db59a1c3bd34.png" },
+  { title: "خارج اصول فقه — حجیت ظواهر قرآن", cat: "اصول فقه", date: "۱۴۰۵/۰۸/۰۱", desc: "بحث حجیت ظواهر کتاب و نسبت آن با سنت.", src: "audio-09.mp3", cover: "file_00000000769881f5b7debbfdc705cb16.png" },
+  { title: "ترک گناه — مراقبه و محاسبه نفس", cat: "اخلاق", date: "۱۴۰۵/۰۷/۲۴", desc: "مباحث اخلاقی دربارهٔ مراقبه، محاسبه نفس و راه‌های ترک گناه.", src: "audio-10.mp3", cover: "88dd9cf0-f334-11f1-9d3a-bf5573a701ec.png" },
+  { title: "معرفت‌شناسی — معرفت حضوری و حصولی", cat: "معرفت‌شناسی", date: "۱۴۰۵/۰۷/۱۷", desc: "تفاوت معرفت حضوری و حصولی و کارکرد هرکدام در معارف دینی.", src: "audio-11.mp3", cover: "c49a4c60-ee8a-11f1-b227-eb494b6e93de.png" }
+];
+
+(function initPodcasts(){
+  const grid = $('podcastGrid');
+  const pAudio = $('podAudio'), pTitle = $('podTitle'), pNow = $('podNow'), pPlay = $('podPlayBtn');
+  if (!grid || !pAudio) return;
+  let cur = -1;
+
+  function render(){
+    grid.innerHTML = '';
+    PODCASTS.forEach((p, i) => {
+      const card = document.createElement('article');
+      card.className = 'podcast-card' + (i === cur ? ' playing' : '');
+      card.innerHTML =
+        '<div class="podcast-cover">' +
+          '<img src="' + p.cover + '" alt="' + p.title + '" loading="lazy">' +
+          '<button class="podcast-play" data-i="' + i + '" aria-label="پخش">' + (i === cur && !pAudio.paused ? '⏸' : '▶') + '</button>' +
+        '</div>' +
+        '<div class="podcast-body">' +
+          '<div class="podcast-meta"><span class="podcast-date">' + p.date + '</span><span class="podcast-cat">' + p.cat + '</span></div>' +
+          '<h3>' + p.title + '</h3>' +
+          '<p>' + p.desc + '</p>' +
+        '</div>';
+      card.querySelector('.podcast-play').onclick = e => {
+        e.stopPropagation();
+        if (i === cur) {
+          if (pAudio.paused) pAudio.play().catch(() => toast('فایل صوتی در دسترس نیست.'));
+          else pAudio.pause();
+        } else play(i);
+      };
+      card.onclick = () => play(i);
+      grid.appendChild(card);
+    });
+  }
+
+  function mark(){
+    grid.querySelectorAll('.podcast-card').forEach((c, i) => {
+      c.classList.toggle('playing', i === cur);
+      const b = c.querySelector('.podcast-play');
+      if (b) b.textContent = (i === cur && !pAudio.paused) ? '⏸' : '▶';
+    });
+  }
+
+  function play(i){
+    if (i < 0 || i >= PODCASTS.length) return;
+    cur = i;
+    const p = PODCASTS[i];
+    pTitle.textContent = p.title;
+    pNow.textContent = p.cat + ' • ' + p.date;
+    mark();
+    if (!p.src){ pAudio.removeAttribute('src'); pAudio.load(); toast('فایل صوتی هنوز آپلود نشده است.'); return; }
+    pAudio.src = p.src;
+    pAudio.play().catch(() => toast('فایل «' + p.src + '» پیدا نشد؛ آن را کنار index.html آپلود کنید.'));
+  }
+
+  pPlay.onclick = () => {
+    if (cur < 0) play(0);
+    else if (pAudio.paused) pAudio.play().catch(() => toast('صوت در دسترس نیست.'));
+    else pAudio.pause();
+  };
+  $('podPrevBtn').onclick = () => play((cur - 1 + PODCASTS.length) % PODCASTS.length);
+  $('podNextBtn').onclick = () => play((cur + 1) % PODCASTS.length);
+  pAudio.onplay = () => { pPlay.textContent = '⏸'; mark(); };
+  pAudio.onpause = () => { pPlay.textContent = '▶'; mark(); };
+  pAudio.onended = () => { pPlay.textContent = '▶'; play((cur + 1) % PODCASTS.length); };
+  pAudio.onerror = () => toast('فایل صوتی یافت نشد یا آپلود نشده است.');
+
+  render();
+})();
 })();
 </script>
 </body>
